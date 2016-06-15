@@ -211,10 +211,15 @@ enable_auto_self = True
 
 #def extending_method(): hello from extending_method
 
+## These are defined in the base template
 $base_attr
 $base_method()
+
+## These are defined in this template
 $extending_attr
 $extending_method()
+
+## This one is passed via the cheetah namespace
 $some_variable_thats_passed_in
 ```
 
@@ -237,8 +242,8 @@ In this example, converting the base template is trivial!  It doesn't do any var
 Converting the extending template is also pretty easy.  Simply convert any variables that were `attr` or `def` (on either the template itself or any base classes) to explicitly use `self.{thatvariable}`:
 
 ```diff
---- extending.tmpl	2016-06-15 11:38:11.236585825 -0700
-+++ extending.tmpl.fixed	2016-06-15 11:38:34.603899805 -0700
+--- extending.tmpl	2016-06-15 12:13:02.339529337 -0700
++++ extending.tmpl.fixed	2016-06-15 12:13:16.655113025 -0700
 @@ -1,7 +1,3 @@
 -#compiler-settings
 -enable_auto_self = True
@@ -247,17 +252,21 @@ Converting the extending template is also pretty easy.  Simply convert any varia
  #extends base
  
  #implements respond
-@@ -11,8 +7,8 @@
- 
+@@ -12,12 +8,12 @@
  #def extending_method(): hello from extending_method
  
+ ## These are defined in the base template
 -$base_attr
 -$base_method()
--$extending_attr
--$extending_method()
 +$self.base_attr
 +$self.base_method()
+ 
+ ## These are defined in this template
+-$extending_attr
+-$extending_method()
 +$self.extending_attr
 +$self.extending_method()
+ 
+ ## This one is passed via the cheetah namespace
  $some_variable_thats_passed_in
 ```
