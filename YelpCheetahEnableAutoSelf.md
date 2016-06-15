@@ -184,7 +184,7 @@ During the migration period, you should not add this to new templates.
 
 "Fixing" templates which have this is relatively simple.  Let's consider the general cases in the following example:
 
-base.tmpl:
+base.tmpl (a template which is `#extend`ed by other templates):
 ```cheetah
 #compiler-settings
 enable_auto_self = True
@@ -196,7 +196,7 @@ enable_auto_self = True
 #def base_method(): hello from base_method
 ```
 
-extending.tmpl:
+extending.tmpl (a template which `#extend`s the base template):
 ```cheetah
 #compiler-settings
 enable_auto_self = True
