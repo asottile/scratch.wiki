@@ -1,4 +1,4 @@
-This refers to: https://github.com/Yelp/yelp_cheetah/ and the setting `enable_auto_self` introduced in [v0.15.2](https://github.com/Yelp/yelp_cheetah/#0152) and defaulted to `False` in 0.17.0 and scheduled for removal in 0.18.0.
+This refers to: https://github.com/Yelp/yelp_cheetah/ and the setting `enable_auto_self` introduced in [v0.15.2](https://github.com/Yelp/yelp_cheetah/#0152) and defaulted to `False` in [v0.17.0](https://github.com/Yelp/yelp_cheetah/#0170) and scheduled for removal in 0.18.0.
 
 ## Variable lookup in various versions of yelp_cheetah
 
