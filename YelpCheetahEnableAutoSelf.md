@@ -180,6 +180,8 @@ enable_auto_self = True
 #end compiler-settings
 ```
 
+To check a template for being trivially converted (if it doesn't do any terrible magic!) use [this](https://gist.github.com/asottile/296cd1dcafc40d880426b9baafed5361).
+
 During the migration period, you should not add this to new templates.
 
 "Fixing" templates which have this is relatively simple.  Let's consider the general cases in the following example:
