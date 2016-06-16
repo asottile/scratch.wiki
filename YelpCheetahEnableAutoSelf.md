@@ -21,7 +21,7 @@ To fully understand the change we must analyze what `$foo` means.  For historica
     - "cheetah globals"
     - `self`
     - the template namespace(s)
-- `global()`
+- `globals()`
 - `builtins`
 
 This had notable problems:
