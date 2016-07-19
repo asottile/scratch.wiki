@@ -8,3 +8,7 @@
 
 - Moving away from starters will eventually trigger Pikachu to appear
 - Evolve eevee determinstically (Rainer -> Vaporeon, Sparky -> Jolteon, Pyro -> Flareon)
+
+## Memes
+
+- http://media.giphy.com/media/rtcxfm2MyZyUM/giphy.gif
