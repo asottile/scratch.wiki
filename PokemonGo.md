@@ -11,5 +11,5 @@
 
 ## Memes
 
-![](http://media.giphy.com/media/rtcxfm2MyZyUM/giphy.gif)
-![](http://i.imgur.com/3rjAr7Y.gifv)
+- https://media.giphy.com/media/rtcxfm2MyZyUM/giphy.gif
+- https://i.imgur.com/3rjAr7Y.gifv
