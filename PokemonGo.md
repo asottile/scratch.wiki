@@ -1,7 +1,7 @@
 ## Links
 
 - [Server Status](http://www.mmoserverstatus.com/pokemon_go)
-- [Mapping Software](https://github.com/AHAAAAAAA/PokemonGo-Map)
+- [Mapping Software](https://github.com/asottile/PokemonGo-Map)
 - [Hidden Stats](http://pkmngotrading.com/wiki/Hidden_Stats)
 
 ## Easter Eggs
