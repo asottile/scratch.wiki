@@ -196,7 +196,7 @@ $ visualize-requirements.py requirements.txt | grep -v '^  '
  zope.interface==4.1.2
 ```
 
-Top level dependencies which depend on six (on old versions of `grep`, don't use `-z`):
+Top level dependencies which depend on six (on old versions of `grep`, don't use `-z` and use `GREP_OPTIONS=` in case you configure `GREP_OPTIONS=--line-buferred`):
 
 ```
 $ visualize-requirements.py requirements.txt | grep -E '^ ([^ ]|  - six)' | grep -Pzo '.+\n   .+'
