@@ -7,8 +7,7 @@ Here's a toy example of where this can go horrible:
 $ tree
 .
 ├── mod1
-│   ├── submod1
-│   │   └── __init__.py
+│   ├── submod1.py
 │   ├── submod2.py
 │   └── __init__.py
 └── mod2.py
