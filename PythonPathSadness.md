@@ -48,3 +48,49 @@ got baz: 1
 ```
 
 Still a problem in python3 too \o/
+
+The above problem can be worked around with PYTHONPATH, here's a related problem which cannot:
+
+```
+$ tree .
+.
+├── mod1
+│   ├── __init__.py
+│   ├── mod2.py
+│   └── run.py
+└── mod2
+    └── __init__.py
+
+2 directories, 4 files
+```
+
+```
+$ find -name '*.py' | xargs tail -n 999
+==> ./mod1/run.py <==
+from __future__ import absolute_import
+
+from mod2 import IMPORT_TARGET
+
+print(IMPORT_TARGET)
+
+==> ./mod1/__init__.py <==
+
+==> ./mod1/mod2.py <==
+# no IMPORT_TARGET here!
+
+==> ./mod2/__init__.py <==
+IMPORT_TARGET = 'hello world!'
+```
+
+```
+$ python -m mod1.run
+hello world!
+```
+
+```
+$ python mod1/run.py
+Traceback (most recent call last):
+  File "mod1/run.py", line 3, in <module>
+    from mod2 import IMPORT_TARGET
+ImportError: cannot import name IMPORT_TARGET
+```
