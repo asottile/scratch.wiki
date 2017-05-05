@@ -1,0 +1,3 @@
+- https://testing.googleblog.com/2014/07/testing-on-toilet-dont-put-logic-in.html
+- http://mauveweb.co.uk/posts/2014/09/every-mock-patch-is-a-little-smell.html
+- http://lists.openstack.org/pipermail/openstack-dev/2015-June/066391.html
