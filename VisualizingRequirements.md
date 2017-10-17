@@ -1,14 +1,14 @@
 1. Enter a built virtualenv of the package / service
-2. Run [this script](https://github.com/asottile/scratch/blob/master/python/visualize-requirements.py)
+2. Run [this script](https://github.com/Yelp/requirements-tools#upgrade-requirements)
 
 For example (using [paasta](https://github.com/Yelp/paasta) as an example)
 
 ```
 $ virtualenv venv
 $ . venv/bin/activate
-$ pip install -rrequirements.txt
-$ visualize-requirements.py requirements.txt
-$ visualize-requirements.py requirements.txt 
+$ pip install -rrequirements.txt requirements-tools
+$ visualize-requirements requirements.txt
+$ visualize-requirements requirements.txt 
  pystaticconfiguration==0.9.0
    - six
  pyyaml==3.11
@@ -199,7 +199,7 @@ $ visualize-requirements.py requirements.txt | grep -v '^  '
 Top level dependencies which depend on six (on old versions of `grep`, don't use `-z` and use `GREP_OPTIONS=` in case you configure `GREP_OPTIONS=--line-buferred`):
 
 ```
-$ visualize-requirements.py requirements.txt | grep -E '^ ([^ ]|  - six)' | grep -Pzo '.+\n   .+'
+$ visualize-requirements requirements.txt | grep -E '^ ([^ ]|  - six)' | grep -Pzo '.+\n   .+'
  pystaticconfiguration==0.9.0
    - six
  docker-py==1.2.3
