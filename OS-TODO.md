@@ -5,7 +5,7 @@ Things I want to work on, in a rough prioritization order
 - [ ] pip-custom-platform: [pip 10](https://github.com/asottile/pip-custom-platform/issues/12)
 - [ ] all-repos documentation + v1.0.0
 - [ ] [tox aliases plugin](https://github.com/tox-dev/tox/issues/647)
-- [ ] anthonywritescode demystify docker volumes
+- [ ] anthonywritescode all about docker volumes
 - [ ] investigate enabling optimizations in deadsnakes (PGO)
 - [ ] pre-commit `repo: meta` [1](https://github.com/pre-commit/pre-commit/issues/405), [2](https://github.com/pre-commit/pre-commit/issues/582), [3](https://github.com/pre-commit/pre-commit-hooks/issues/63)
 - [ ] pre-commit `default_stages` -- probably necessary to work with `commit-msg` + `pre-commit` unless the default is already sane (`stages: [commit]`)
