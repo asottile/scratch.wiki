@@ -13,4 +13,4 @@ Things I want to work on, in a rough prioritization order
 - [ ] OS depends (powered by all-repos)
 - [ ] OS migration-status (powered by all-repos)
 - [ ] github interdiff bot
-- [ ] pip-custom-platform: python3.7
+- [ ] pip-custom-platform: [python3.7](https://github.com/asottile/pip-custom-platform/issues/14)
