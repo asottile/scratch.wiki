@@ -13,3 +13,5 @@ Things I want to work on, in a rough prioritization order
 - OS migration-status (powered by all-repos)
 - github interdiff bot
 - pip-custom-platform: [python3.7](https://github.com/asottile/pip-custom-platform/issues/14)
+- docker-push-if-changed
+- docker-build-with-volumes
