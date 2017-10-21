@@ -12,5 +12,6 @@ Things I want to work on, in a rough prioritization order
 - github interdiff bot
 - pip-custom-platform: [python3.7](https://github.com/asottile/pip-custom-platform/issues/14)
 - upstream `pip install --prune`
+- upstream `pip install --platform` and `pip wheel --platform`
 - docker-push-if-changed
 - docker-build-with-volumes
