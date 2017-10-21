@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- `all-repos-sed '/    \*\/tmp\*/d' .coveragerc`
 - all-repos documentation + v1.0.0
 - [tox aliases plugin](https://github.com/tox-dev/tox/issues/647)
 - anthonywritescode all about docker volumes
