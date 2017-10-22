@@ -27,6 +27,8 @@
     - Copy `EFI/ubuntu/grubx64.efi` to `EFI/Boot/bootx64.efi`
     - Optional: set an icon for your volume by copying an `icns` file to `/Volumes/NO\ NAME/.VolumeIcon.icns`
 
+`apt install macfanctld`
+
 To be continued!
 
 TODO: https://support.rackspace.com/how-to/create-a-linux-swap-file/
