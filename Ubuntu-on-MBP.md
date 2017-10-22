@@ -9,7 +9,8 @@
 
 - Follow installation instructions, when it gets to the step for erasing disk and installing choose the "Something else" option to manually set up partitions
     - Create 1 EFI partition, following some guide I picked a 210MB partition for this
-    - Create another partition for the OS, I left ~12GB for swap space, I couldn't figure out how to make swap during installation so I left that for after installation
+    - Create 1 partition for /boot (ext4, 400MB)
+    - Create another partition for the OS ("physical volume for encryption", rest of the space)
 
 - Once that is done, it should restart and boot into ubuntu
 
@@ -27,3 +28,5 @@
     - Optional: set an icon for your volume by copying an `icns` file to `/Volumes/NO\ NAME/.VolumeIcon.icns`
 
 To be continued!
+
+TODO: https://support.rackspace.com/how-to/create-a-linux-swap-file/
