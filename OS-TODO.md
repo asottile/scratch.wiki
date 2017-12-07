@@ -3,7 +3,7 @@ Things I want to work on, in a rough prioritization order
 - [cpython lchown](https://github.com/python/cpython/pull/4267)
 - [tox aliases plugin](https://github.com/tox-dev/tox/issues/647)
 - anthonywritescode all about docker volumes
-- personal puppet
+- un-noqa (via tokenize-rt + flake8)
 - flake8 plugin for unused imports + `# type: ...` comments
 - pre-commit-mirror-maker: `types`
 - pre-commit `default_stages` -- probably necessary to work with `commit-msg` + `pre-commit` unless the default is already sane (`stages: [commit]`)
@@ -11,7 +11,6 @@ Things I want to work on, in a rough prioritization order
 - OS depends (powered by all-repos)
 - OS migration-status (powered by all-repos)
 - github interdiff bot
-- pip-custom-platform: [python3.7](https://github.com/asottile/pip-custom-platform/issues/14)
 - upstream `pip install --prune`
 - upstream `pip install --platform` and `pip wheel --platform`
 - docker-push-if-changed
