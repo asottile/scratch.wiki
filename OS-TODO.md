@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- [cpython lchown](https://github.com/python/cpython/pull/4267)
 - [tox aliases plugin](https://github.com/tox-dev/tox/issues/647)
 - anthonywritescode all about docker volumes
 - un-noqa (via tokenize-rt + flake8)
