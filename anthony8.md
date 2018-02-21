@@ -1,5 +1,7 @@
 ideas for a flake8 plugin
 
+### `open(..., 'r')` => `open(...)`
+
 ### useless `**`
 
 ```console
