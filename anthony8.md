@@ -1,6 +1,6 @@
 ideas for a flake8 plugin
 
-### `[x, y, z,]` => `[x, y, z]` (same for other structures
+### `[x, y, z,]` => `[x, y, z]` (same for other structures)
 
 TODO: ast parser for this
 
