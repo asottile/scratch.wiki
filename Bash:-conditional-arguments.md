@@ -33,7 +33,7 @@ The correct fix for this in bash is to use an array:
 ```bash
 args=()
 
-if [ -n "$NAME" ]; then
+if [ -n "${NAME}" ]; then
     args+=("--hello=${NAME}")
 fi
 
