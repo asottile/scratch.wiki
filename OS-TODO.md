@@ -8,7 +8,6 @@ Things I want to work on, in a rough prioritization order
 - pre-commit-mirror-maker: `types`
 - pre-commit `default_stages` -- probably necessary to work with `commit-msg` + `pre-commit` unless the default is already sane (`stages: [commit]`)
 - pre-commit `default_languages` -- nice to have so you don't have to repeat `language_version: 2.1.5` / `language_version: python3.6`
-- OS depends (powered by all-repos)
 - OS migration-status (powered by all-repos)
 - github interdiff bot
 - upstream `pip install --prune`
