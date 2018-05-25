@@ -1,5 +1,9 @@
 ideas for a flake8 plugin
 
+### `if bool(...)` / `if not bool(...)`
+
+TODO: ast parser for this
+
 ### `[x, y, z,]` => `[x, y, z]` (same for other structures)
 
 TODO: ast parser for this
