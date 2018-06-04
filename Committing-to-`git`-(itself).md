@@ -6,4 +6,4 @@
     - then send with `--to=...` yourself
     - then `--to=git@vger.kernel.org`
 
-Some example patches I've sent [0](https://marc.info/?l=git&m=150283014132406&w=2)
+Some example patches I've sent [0](https://marc.info/?l=git&m=150283014132406&w=2) [1](https://marc.info/?l=git&m=152814440730807&w=2)
