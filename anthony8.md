@@ -1,5 +1,9 @@
 ideas for a flake8 plugin
 
+### `if subprocess.check_call(`
+
+probably want `.call`
+
 ### `if bool(...)` / `if not bool(...)`
 
 TODO: ast parser for this
