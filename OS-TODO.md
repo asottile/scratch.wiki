@@ -11,6 +11,5 @@ Things I want to work on, in a rough prioritization order
 - OS migration-status (powered by all-repos)
 - github interdiff bot
 - upstream `pip install --prune`
-- upstream `pip install --platform` and `pip wheel --platform`
 - docker-push-if-changed
 - docker-build-with-volumes
