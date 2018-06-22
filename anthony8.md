@@ -1,5 +1,9 @@
 ideas for a flake8 plugin
 
+### `vars(x)['y']` => `x.y`
+
+Maybe also `vars(x).get('y')` => `getattr(x, 'y', None)`
+
 ### `if subprocess.check_call(`
 
 probably want `.call`
