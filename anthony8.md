@@ -1,5 +1,9 @@
 ideas for a flake8 plugin
 
+### unnecessary `local` / `global`
+
+if the reference is not assigned in scope
+
 ### `vars(x)['y']` => `x.y`
 
 Maybe also `vars(x).get('y')` => `getattr(x, 'y', None)`
