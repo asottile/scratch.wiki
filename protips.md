@@ -64,6 +64,10 @@ $ grep -l -r '^v[tab]' .
 
 `^\` sends `SIGQUIT` (default behaviour: terminate + produce a core dump) which can be useful to kill things that normally catch `^C` (`SIGINT`).
 
+### github: `[y]`
+
+pressing `[y]` on a github page will give you a permalink
+
 ### ssh: `~.`
 
 When an ssh session is stuck, you can type this combination and it will disconnect.  `~?` shows the other things ssh recognizes but I don't think they're that useful
