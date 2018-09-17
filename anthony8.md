@@ -1,6 +1,6 @@
 ideas for a flake8 plugin
 
-### unnecessary `local` / `global`
+### unnecessary `nonlocal` / `global`
 
 if the reference is not assigned in scope
 
