@@ -1,5 +1,7 @@
 Things I want to work on, in a rough prioritization order
 
+- [cpython bpo-16806](https://bugs.python.org/issue16806)
+- [cpython bpo-12782](https://bugs.python.org/issue12782)
 - [package normcmd](https://github.com/tox-dev/tox/issues/749)
 - [custom functions / importers tests for libsass](https://github.com/sass/libsass-python/pull/232#issuecomment-363266197)
 - [label colors](https://github.com/asottile/label-test)
