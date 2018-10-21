@@ -15,5 +15,6 @@ And then set up a virtualenv with
 
 ```bash
 virtualenv venv -p ~/workspace/cpython/prefix/bin/python3
-# virtualenv venv -p ~/workspace/cpython/prefix/bin/python for python 2.x
+# for python 2.x
+# virtualenv venv -p ~/workspace/cpython/prefix/bin/python
 ```
