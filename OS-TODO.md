@@ -1,5 +1,8 @@
 Things I want to work on, in a rough prioritization order
 
+- docker layer hardlink optimization
+- pytest pygments lexer
+- bot which plays pokeradar
 - pytest collection time profiling plugin
 - [cpython bpo-12782](https://bugs.python.org/issue12782)
 - [package normcmd](https://github.com/tox-dev/tox/issues/749)
