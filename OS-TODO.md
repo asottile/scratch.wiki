@@ -1,6 +1,7 @@
 Things I want to work on, in a rough prioritization order
 
 - docker layer hardlink optimization
+- pre-commit pygments lexer
 - pytest pygments lexer
 - bot which plays pokeradar
 - pytest collection time profiling plugin
