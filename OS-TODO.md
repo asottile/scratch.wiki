@@ -2,7 +2,6 @@ Things I want to work on, in a rough prioritization order
 
 - docker layer hardlink optimization
 - pre-commit pygments lexer
-- pytest pygments lexer
 - bot which plays pokeradar
 - pytest collection time profiling plugin
 - [cpython bpo-12782](https://bugs.python.org/issue12782)
