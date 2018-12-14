@@ -1,7 +1,7 @@
 - [html docs](https://git.github.io/htmldocs/SubmittingPatches.html) (including commit message constructs)
 -  Make sure to `git commit -s` (not `-S`!)
 - `git format-patch HEAD^`
-- `PATH=$PWD/prefix/bin git send-email --to=... *.patch`
+- `PATH=$PWD/prefix/bin:$PATH git send-email --to=... *.patch`
     - first use `--dry-run`
     - then send with `--to=...` yourself
     - then `--to=git@vger.kernel.org`
