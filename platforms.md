@@ -84,3 +84,43 @@ peval("sys.implementation.name")
 - **`platform.system()`**: `'Darwin'`
 - **`platform.python_implementation()`**: `'CPython'`
 - **`sys.implementation.name`**: `'cpython'`
+
+### windows 7
+
+#### cpython 2.x (32 bit)
+
+- **`sys.version`**: `'2.7.14 (v2.7.14:84471935ed, Sep 16 2017, 20:19:30) [MSC v
+.1500 32 bit (Intel)]'`
+- **`os.name`**: `'nt'`
+- **`sys.platform`**: `'win32'`
+- **`platform.system()`**: `'Windows'`
+- **`platform.python_implementation()`**: `'CPython'`
+- **`sys.implementation.name`**: `<<not available>>`
+
+#### cpython 3.x (32 bit)
+
+- **`sys.version`**: `'3.6.4 (v3.6.4:d48eceb, Dec 19 2017, 06:04:45) [MSC v.1900
+ 32 bit (Intel)]'`
+- **`os.name`**: `'nt'`
+- **`sys.platform`**: `'win32'`
+- **`platform.system()`**: `'Windows'`
+- **`platform.python_implementation()`**: `'CPython'`
+- **`sys.implementation.name`**: `'cpython'`
+
+#### cygwin 2.x (32 bit)
+
+- **`sys.version`**: `'2.7.14 (default, Oct 31 2017, 21:15:21) \n[GCC 6.4.0]'`
+- **`os.name`**: `'posix'`
+- **`sys.platform`**: `'cygwin'`
+- **`platform.system()`**: `'CYGWIN_NT-6.1'`
+- **`platform.python_implementation()`**: `'CPython'`
+- **`sys.implementation.name`**: `<<not available>>`
+
+#### cygwin 3.x (32 bit)
+
+- **`sys.version`**: `'3.6.4 (default, Jan  7 2018, 17:45:56) \n[GCC 6.4.0]'`
+- **`os.name`**: `'posix'`
+- **`sys.platform`**: `'cygwin'`
+- **`platform.system()`**: `'CYGWIN_NT-6.1'`
+- **`platform.python_implementation()`**: `'CPython'`
+- **`sys.implementation.name`**: `'cpython'`
