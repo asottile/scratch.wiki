@@ -107,7 +107,7 @@ peval("sys.implementation.name")
 - **`platform.python_implementation()`**: `'CPython'`
 - **`sys.implementation.name`**: `'cpython'`
 
-#### cygwin 2.x (32 bit)
+#### cygwin cpython 2.x (32 bit)
 
 - **`sys.version`**: `'2.7.14 (default, Oct 31 2017, 21:15:21) \n[GCC 6.4.0]'`
 - **`os.name`**: `'posix'`
@@ -116,7 +116,7 @@ peval("sys.implementation.name")
 - **`platform.python_implementation()`**: `'CPython'`
 - **`sys.implementation.name`**: `<<not available>>`
 
-#### cygwin 3.x (32 bit)
+#### cygwin cpython 3.x (32 bit)
 
 - **`sys.version`**: `'3.6.4 (default, Jan  7 2018, 17:45:56) \n[GCC 6.4.0]'`
 - **`os.name`**: `'posix'`
