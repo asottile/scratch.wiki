@@ -64,3 +64,23 @@ peval("sys.implementation.name")
 - **`platform.system()`**: `'Linux'`
 - **`platform.python_implementation()`**: `'PyPy'`
 - **`sys.implementation.name`**: `'pypy'`
+
+### macos mojave
+
+#### cpython 2.x
+
+- **`sys.version`**: `'2.7.10 (default, Aug 17 2018, 19:45:58) \n[GCC 4.2.1 Compatible Apple LLVM 10.0.0 (clang-1000.0.42)]'`
+- **`os.name`**: `'posix'`
+- **`sys.platform`**: `'darwin'`
+- **`platform.system()`**: `'Darwin'`
+- **`platform.python_implementation()`**: `'CPython'`
+- **`sys.implementation.name`**: `<<not available>>`
+
+#### cpython 3.x
+
+- **`sys.version`**: `'3.7.0 (default, Jul  2 2018, 08:57:29) \n[Clang 9.1.0 (clang-902.0.39.2)]'`
+- **`os.name`**: `'posix'`
+- **`sys.platform`**: `'darwin'`
+- **`platform.system()`**: `'Darwin'`
+- **`platform.python_implementation()`**: `'CPython'`
+- **`sys.implementation.name`**: `'cpython'`
