@@ -8,7 +8,7 @@ import sys
 
 class NA(object):
     def __repr__(self):
-        return '<<not available>>'
+        return "<<not available>>"
 
 def peval(s):
     try:
