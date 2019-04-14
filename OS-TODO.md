@@ -1,5 +1,7 @@
 Things I want to work on, in a rough prioritization order
 
+- `gc.freeze()` backport
+- nano bracket matching
 - docker layer hardlink optimization
 - bot which plays pokeradar
 - pytest collection time profiling plugin
