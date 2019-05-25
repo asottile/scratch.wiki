@@ -14,6 +14,5 @@ Things I want to work on, in a rough prioritization order
 - [tox aliases plugin](https://github.com/tox-dev/tox/issues/647)
 - anthonywritescode all about docker volumes
 - OS migration-status (powered by all-repos)
-- github interdiff bot
 - upstream `pip install --prune`
 - docker-build-with-volumes
