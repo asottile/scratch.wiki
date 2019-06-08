@@ -16,10 +16,6 @@ probably want `.call`
 
 TODO: ast parser for this
 
-### `[x, y, z,]` => `[x, y, z]` (same for other structures)
-
-TODO: ast parser for this
-
 ### `open(..., 'r')` => `open(...)`
 
 TODO: ast parser for this
