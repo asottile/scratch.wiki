@@ -2,7 +2,6 @@ Things I want to work on, in a rough prioritization order
 
 - pytest test pollution plugin
 - 3.5.1 /opt package
-- `tox --devenv`
 - `gc.freeze()` backport
 - nano bracket matching
 - docker layer hardlink optimization
