@@ -173,6 +173,8 @@ via `pacman -Sy mingw-w64-x86_64-python2`
 
 #### msys2 (mingw64) cpython 3.x (64 bit)
 
+via `pacman -Sy mingw-w64-x86_64-python2`
+
 - **`sys.version`**: `'3.7.3 (default, May 28 2019, 08:37:07)  [GCC 8.3.0 64 bit (AMD64)]'`
 - **`os.name`**: `'nt'`
 - **`sys.platform`**: `'win32'`
