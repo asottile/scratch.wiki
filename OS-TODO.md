@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- github sponsorship
 - pytest test pollution plugin
 - 3.5.1 /opt package
 - `gc.freeze()` backport
