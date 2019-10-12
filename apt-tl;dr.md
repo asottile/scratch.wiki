@@ -22,4 +22,5 @@ RUN : \
 - `apt autoremove --purge` - remove any packages which are no longer depended on (usually useful after `apt purge`)
 - `dpkg -l` - list all currently installed packages
 - `dpkg -L $pkg` - list the files installed by a particular package
+- `dpkg -S path/to/file` - find which package provides this file (for instance `dpkg -S "$(which dc)"`)
 - `aptitude why $pkg` - tell me why a particular package is installed
