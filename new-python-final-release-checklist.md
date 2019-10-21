@@ -1,3 +1,11 @@
+### update the max version supported in setup-cfg-fmt
+
+for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/22)
+
+### update the max version supported in setuptools-golang
+
+for example [this PR](https://github.com/asottile/setuptools-golang/pull/40)
+
 ### rebuild binary wheels
 
 (double check newly released
@@ -7,10 +15,6 @@
 - libsass
 - pyterminalsize
 - setuptools-golang-examples
-
-### update the max version supported in setup-cfg-fmt
-
-for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/22)
 
 ### replace backports where necessary
 
