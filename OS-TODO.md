@@ -1,8 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
 - pytest test pollution plugin
-- 3.5.1 /opt package
-- `gc.freeze()` backport
 - docker layer hardlink optimization
 - bot which plays pokeradar
 - pytest collection time profiling plugin
