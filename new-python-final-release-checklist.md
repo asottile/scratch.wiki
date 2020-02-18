@@ -10,11 +10,9 @@ for example [this PR](https://github.com/asottile/setuptools-golang/pull/40)
 
 (double check newly released
 
-- dockerfile
 - future-breakpoint
 - libsass
 - pyterminalsize
-- setuptools-golang-examples
 
 ### replace backports where necessary
 
