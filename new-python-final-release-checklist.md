@@ -8,8 +8,6 @@ for example [this PR](https://github.com/asottile/setuptools-golang/pull/40)
 
 ### rebuild binary wheels
 
-(double check newly released
-
 - future-breakpoint
 - libsass
 - pyterminalsize
