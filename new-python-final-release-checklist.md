@@ -9,7 +9,6 @@ for example [this PR](https://github.com/asottile/setuptools-golang/pull/40)
 ### rebuild binary wheels
 
 - future-breakpoint
-- libsass
 - pyterminalsize
 
 ### replace backports where necessary
