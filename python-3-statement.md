@@ -8,7 +8,7 @@
     - email: (find my email address through my git commits -- use the umich.edu address)
 
 Some exclusions:
-- `future-breakpoint` / `future-fstrings` will likely still support python2 but will not receive (much/any) maintenance
+- `future-fstrings` will likely still support python2 but will not receive (much/any) maintenance
 
 ### 3.6.0
 
