@@ -4,7 +4,7 @@ for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/22)
 
 ### update the max version supported in setuptools-golang
 
-for example [this PR](https://github.com/asottile/setuptools-golang/pull/40
+for example [this PR](https://github.com/asottile/setuptools-golang/pull/40)
 
 ### regenerate symbols in flake8-typing-imports
 
