@@ -8,7 +8,6 @@ Things I want to work on, in a rough prioritization order
 - [package normcmd](https://github.com/tox-dev/tox/issues/749)
 - [custom functions / importers tests for libsass](https://github.com/sass/libsass-python/pull/232#issuecomment-363266197)
 - [tox aliases plugin](https://github.com/tox-dev/tox/issues/647)
-- anthonywritescode all about docker volumes
 - OS migration-status (powered by all-repos)
 - upstream `pip install --prune`
 - docker-build-with-volumes
