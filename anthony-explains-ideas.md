@@ -1,0 +1,6 @@
+- `@property`
+- a github PR
+- argparse
+- intro to mypy
+- simple python dockerfile
+- venv / virtualenv
