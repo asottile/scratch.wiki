@@ -4,3 +4,5 @@
 - intro to mypy
 - simple python dockerfile
 - venv / virtualenv
+- cffi
+- regexes
