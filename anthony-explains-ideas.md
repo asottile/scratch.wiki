@@ -1,7 +1,8 @@
 - `@property`
-- a github PR
+- tox
 - argparse
-- intro to mypy
+- intro to mypy (type annotations)
+- `*splat` / `**splat`
 - simple python dockerfile
 - venv / virtualenv
 - cffi
