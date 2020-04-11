@@ -8,3 +8,4 @@
 - cffi
 - regexes
 - immutability
+- argument types (position, default, named, positional-only, splat, etc.)
