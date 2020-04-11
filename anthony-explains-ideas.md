@@ -2,7 +2,7 @@
 - tox
 - argparse
 - intro to mypy (type annotations)
-- `*splat` / `**splat`
+- `*splat` / `**splat` + generalized unpackings (PEP 448)
 - simple python dockerfile
 - venv / virtualenv
 - cffi
