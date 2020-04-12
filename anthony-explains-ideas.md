@@ -1,4 +1,3 @@
-- `@property`
 - tox
 - argparse
 - `breakpoint()` / `pdb`
