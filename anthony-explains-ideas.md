@@ -1,6 +1,7 @@
 - `@property`
 - tox
 - argparse
+- `breakpoint()` / `pdb`
 - intro to mypy (type annotations)
 - `*splat` / `**splat` + generalized unpackings (PEP 448)
 - simple python dockerfile
