@@ -1,4 +1,5 @@
 - tox
+- difference between `-> None` and `-> NoReturn`
 - argparse
 - `breakpoint()` / `pdb`
 - intro to mypy (type annotations)
