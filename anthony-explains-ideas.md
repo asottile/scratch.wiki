@@ -1,3 +1,5 @@
+(arbitrarily ordered, don't worry!)
+
 - tox
 - difference between `-> None` and `-> NoReturn`
 - argparse
