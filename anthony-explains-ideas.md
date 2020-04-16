@@ -9,4 +9,5 @@
 - cffi
 - regexes
 - immutability
+- asyncio
 - argument types (position, default, named, positional-only, splat, etc.)
