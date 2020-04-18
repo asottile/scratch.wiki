@@ -2,6 +2,7 @@
 
 - tox
 - argparse
+- what is the difference between `except:` and `except Exception:` (theendlessriver)
 - `breakpoint()` / `pdb`
 - intro to mypy (type annotations)
 - disassembler
