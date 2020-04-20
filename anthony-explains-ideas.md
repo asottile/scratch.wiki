@@ -3,7 +3,6 @@
 - tox
 - argparse
 - `src` layout
-- what is the difference between `except:` and `except Exception:` (theendlessriver)
 - `breakpoint()` / `pdb`
 - intro to mypy (type annotations)
 - disassembler
@@ -15,3 +14,4 @@
 - immutability
 - asyncio
 - argument types (position, default, named, positional-only, splat, etc.)
+- `typing.Protocol` (pylang)
