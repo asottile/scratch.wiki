@@ -17,3 +17,4 @@
 - `raise T` vs `raise T()` - https://twitter.com/imomaliev_/status/1252477493761716225
 - argument types (position, default, named, positional-only, splat, etc.)
 - `typing.Protocol` (pylang)
+- fstrings
