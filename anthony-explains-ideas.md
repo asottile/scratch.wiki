@@ -12,6 +12,7 @@
 - cffi
 - regexes
 - immutability
+- virtual machine setup tutorial
 - zipapps
 - asyncio
 - argument types (position, default, named, positional-only, splat, etc.)
