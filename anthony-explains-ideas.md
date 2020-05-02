@@ -12,7 +12,6 @@
 - cffi
 - regexes
 - immutability
-- zipapps
 - asyncio
 - argument types (position, default, named, positional-only, splat, etc.)
 - `typing.Protocol` (pylang)
