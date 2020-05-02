@@ -70,3 +70,11 @@ class Visitor(ast.NodeVisitor):
 #### automatically rewritable?
 
 shouldn't be too difficult with tokenize-rt
+
+## auto raw strings
+
+for example
+
+```python
+f'\\\\?\\{wat}'  # fr'\\?\{wat}'
+```
