@@ -19,7 +19,6 @@
 - one way to do things -- but python has so many! what to do!  ([Stijn van Drongelen on youtube](https://www.youtube.com/watch?v=8P7lXLXR_3c&lc=UgzB9_ntrZU-qGcNsIt4AaABAg))
 - why is windows your main os?
 - explain tty (PanosTrak)
-- implicit string joining (thanks @jay_al97)
 - puppet setup ([twitter @mahdiech](https://twitter.com/mahdiech/status/1256609097543086080), [yt @PyTaxNum](https://www.youtube.com/watch?v=qL3xc8hwU7c&lc=Ugw_93sMxB_jvOvyqQd4AaABAg))
 - postmortem debugging
 - why asottile dislikes pathlib
