@@ -21,3 +21,4 @@
 - explain tty (PanosTrak)
 - puppet setup ([twitter @mahdiech](https://twitter.com/mahdiech/status/1256609097543086080), [yt @PyTaxNum](https://www.youtube.com/watch?v=qL3xc8hwU7c&lc=Ugw_93sMxB_jvOvyqQd4AaABAg))
 - why asottile dislikes pathlib
+- how to get into open source
