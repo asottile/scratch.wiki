@@ -5,6 +5,7 @@
 - `src` layout
 - `breakpoint()` / `pdb`
 - intro to mypy (type annotations)
+- context managers
 - disassembler
 - `*splat` / `**splat` + generalized unpackings (PEP 448)
 - simple python dockerfile
