@@ -22,4 +22,3 @@
 - explain tty (PanosTrak)
 - why asottile dislikes pathlib
 - how to get into open source
-- pypy vs pypi
