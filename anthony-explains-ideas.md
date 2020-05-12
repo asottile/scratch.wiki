@@ -13,6 +13,7 @@
 - cffi
 - regexes
 - immutability
+- intro to yaml
 - asyncio
 - when to pin dependencies
 - `typing.Protocol` (pylang)
