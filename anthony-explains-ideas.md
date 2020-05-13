@@ -27,3 +27,4 @@
 - why asottile dislikes pathlib
 - single quoted strings
 - git rebase -i
+- pytest.mark.parametrize
