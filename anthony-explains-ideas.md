@@ -26,3 +26,4 @@
 - why is windows your main os?
 - why asottile dislikes pathlib
 - single quoted strings
+- git rebase -i
