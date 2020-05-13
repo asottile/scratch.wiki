@@ -14,6 +14,9 @@
 - regexes
 - immutability
 - intro to yaml
+- curses
+- curses mouse integration
+- curses colors
 - asyncio
 - when to pin dependencies
 - `typing.Protocol` (pylang)
@@ -23,4 +26,3 @@
 - why is windows your main os?
 - why asottile dislikes pathlib
 - single quoted strings
-- git bisect example
