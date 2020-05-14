@@ -21,6 +21,7 @@
 - when to pin dependencies
 - `typing.Protocol` (pylang)
 - fstrings
+- python 0
 - one way to do things -- but python has so many! what to do!  ([Stijn van Drongelen on youtube](https://www.youtube.com/watch?v=8P7lXLXR_3c&lc=UgzB9_ntrZU-qGcNsIt4AaABAg))
 - why is windows your main os?
 - why asottile dislikes pathlib
