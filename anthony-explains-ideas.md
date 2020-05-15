@@ -17,6 +17,7 @@
 - curses
 - curses mouse integration
 - curses colors
+- backport packages
 - asyncio
 - when to pin dependencies
 - `typing.Protocol` (pylang)
