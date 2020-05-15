@@ -28,3 +28,4 @@
 - why asottile dislikes pathlib
 - single quoted strings
 - git rebase -i
+- why an empty commit at the beginning of git history? (kinbiko)
