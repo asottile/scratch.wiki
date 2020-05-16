@@ -14,7 +14,6 @@
 - regexes
 - immutability
 - intro to yaml
-- curses
 - curses mouse integration
 - curses colors
 - backport packages
