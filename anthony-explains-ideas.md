@@ -29,3 +29,4 @@
 - git rebase -i
 - why is there a `:` in the docker command (rkj)
 - bashrc vs bash_profile
+- why avoid `ADD <url>` in dockerfiles
