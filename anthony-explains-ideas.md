@@ -28,3 +28,4 @@
 - single quoted strings
 - git rebase -i
 - bashrc vs bash_profile
+- what is #!
