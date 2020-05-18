@@ -7,7 +7,7 @@
 - intro to mypy (type annotations)
 - context managers
 - disassembler
-- `*splat` / `**splat` + generalized unpackings (PEP 448)
+- `*splat` / `**splat`
 - simple python dockerfile
 - venv / virtualenv
 - cffi
