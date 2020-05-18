@@ -28,4 +28,3 @@
 - single quoted strings
 - git rebase -i
 - bashrc vs bash_profile
-- why avoid `ADD <url>` in dockerfiles
