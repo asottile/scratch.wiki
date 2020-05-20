@@ -30,3 +30,4 @@
 - bashrc vs bash_profile
 - multi stage docker builds
 - what is #!
+- TDD
