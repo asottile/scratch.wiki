@@ -28,3 +28,4 @@
 - git rebase -i
 - bashrc vs bash_profile
 - multi stage docker builds
+- python packaging
