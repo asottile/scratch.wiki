@@ -30,3 +30,4 @@
 - multi stage docker builds
 - python packaging
 - git diff / blame / show -w
+- why git push origin HEAD
