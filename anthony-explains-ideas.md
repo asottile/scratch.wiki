@@ -32,3 +32,4 @@
 - undoing an accidental commit
 - amending into an old commit
 - project setup
+- portable python applications
