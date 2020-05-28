@@ -9,7 +9,6 @@
 - disassembler
 - `*splat` / `**splat`
 - simple python dockerfile
-- venv / virtualenv
 - cffi
 - regexes
 - immutability
