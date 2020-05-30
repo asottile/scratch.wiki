@@ -32,4 +32,5 @@
 - project setup
 - portable python applications
 - generator coroutines
+- merge conflicts
 - pickle OMG
