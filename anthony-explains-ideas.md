@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- tox
 - argparse
 - `src` layout
 - `breakpoint()` / `pdb`
