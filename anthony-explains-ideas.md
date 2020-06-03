@@ -32,3 +32,4 @@
 - generator coroutines
 - merge conflicts
 - pickle OMG
+- getopt in C / C++
