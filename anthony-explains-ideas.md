@@ -32,4 +32,4 @@
 - generator coroutines
 - merge conflicts
 - pickle OMG
-- annotation of __getitem__ and overloads
+- annotation of `__getitem__` and overloads
