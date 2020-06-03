@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- argparse
 - `src` layout
 - `breakpoint()` / `pdb`
 - intro to mypy (type annotations)
