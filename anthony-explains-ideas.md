@@ -2,7 +2,6 @@
 
 - `src` layout
 - `breakpoint()` / `pdb`
-- intro to mypy (type annotations)
 - context managers
 - disassembler
 - `*splat` / `**splat`
