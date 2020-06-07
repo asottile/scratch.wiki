@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- `src` layout
 - `breakpoint()` / `pdb`
 - context managers
 - disassembler
