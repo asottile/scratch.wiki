@@ -32,3 +32,4 @@
 - pickle OMG
 - getopt in C / C++
 - hackerman debugging tmux synchronize-panes
+- stdout / stderr
