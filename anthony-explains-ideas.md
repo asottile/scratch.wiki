@@ -24,7 +24,6 @@
 - multi stage docker builds
 - python packaging
 - undoing an accidental commit
-- amending into an old commit
 - project setup
 - portable python applications
 - generator coroutines
