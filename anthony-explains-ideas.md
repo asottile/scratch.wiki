@@ -6,7 +6,6 @@
 - `*splat` / `**splat`
 - simple python dockerfile
 - cffi
-- regexes
 - immutability
 - intro to yaml
 - curses mouse integration
