@@ -33,3 +33,4 @@
 - functools lru_cache
 - introduction to pre-commit
 - `__future__` flags
+- upgrading python versions
