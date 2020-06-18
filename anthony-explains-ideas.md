@@ -30,7 +30,6 @@
 - pickle OMG
 - getopt in C / C++
 - `__call__` vs `__init__` vs `__new__` context https://stackoverflow.com/questions/6760685/creating-a-singleton-in-python 
-- functools lru_cache
 - introduction to pre-commit
 - `__future__` flags
 - upgrading python versions
