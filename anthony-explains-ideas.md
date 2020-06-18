@@ -22,7 +22,6 @@
 - bashrc vs bash_profile
 - multi stage docker builds
 - python packaging
-- undoing an accidental commit
 - project setup
 - portable python applications
 - generator coroutines
