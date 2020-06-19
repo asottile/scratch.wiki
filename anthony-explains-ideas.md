@@ -31,3 +31,4 @@
 - `__call__` vs `__init__` vs `__new__` context https://stackoverflow.com/questions/6760685/creating-a-singleton-in-python 
 - introduction to pre-commit
 - upgrading python versions
+- first argument annotation (self) mypy
