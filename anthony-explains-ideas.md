@@ -21,7 +21,6 @@
 - git rebase -i
 - bashrc vs bash_profile
 - multi stage docker builds
-- python packaging
 - project setup
 - portable python applications
 - generator coroutines
