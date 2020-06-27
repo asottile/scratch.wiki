@@ -32,3 +32,4 @@
 - upgrading python versions
 - first argument annotation (self) mypy
 - git show
+- oauth2 explanation
