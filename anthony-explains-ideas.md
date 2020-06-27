@@ -31,5 +31,4 @@
 - introduction to pre-commit
 - upgrading python versions
 - first argument annotation (self) mypy
-- deadsnakes
 - git show
