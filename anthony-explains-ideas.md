@@ -36,3 +36,4 @@
 - PATH
 - faq: how I got into programming
 - faq: job history
+- faq: education background
