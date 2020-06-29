@@ -35,3 +35,4 @@
 - setuptools include_package_data
 - PATH
 - faq: how I got into programming
+- faq: job history
