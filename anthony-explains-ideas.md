@@ -34,3 +34,4 @@
 - oauth2 explanation
 - setuptools include_package_data
 - PATH
+- faq: how I got into programming
