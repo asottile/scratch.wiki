@@ -37,3 +37,4 @@
 - faq: how I got into programming
 - faq: job history
 - faq: education background
+- `__init__.py`, (420, `__all__`, `*` imports, etc.)
