@@ -71,3 +71,9 @@ pressing `[y]` on a github page will give you a permalink
 ### ssh: `~.`
 
 When an ssh session is stuck, you can type this combination and it will disconnect.  `~?` shows the other things ssh recognizes but I don't think they're that useful
+
+### bash: `ctrl+shift+u`
+
+this allows you to type a unicode code point on the terminal more easily
+
+so for example this key sequence: <kbd>ctrl+shift+u</kbd> <kbd>2603</kbd> <kbd>enter</kbd> will give you `☃`
