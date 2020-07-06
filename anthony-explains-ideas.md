@@ -41,3 +41,4 @@
 - tab complete in repl / pdb
 - faq: stream deck
 - git cherry-pick
+- important data structures for interviews
