@@ -43,3 +43,4 @@
 - git cherry-pick
 - important data structures for interviews
 - mocking with pytest
+- basics of docker
