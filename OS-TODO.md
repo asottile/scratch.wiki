@@ -1,7 +1,8 @@
 Things I want to work on, in a rough prioritization order
 
-- update all my youtube descriptions]
+- update all my youtube descriptions
 - babi hang
+- automatically add FUNDING to my github repos
 - pytest test pollution plugin
 - docker layer hardlink optimization
 - pytest collection time profiling plugin
