@@ -16,6 +16,8 @@ RUN : \
 
 ### interactively
 
+[this is now available in video form](https://www.youtube.com/watch?v=ctGpRWCi8QU)
+
 - `apt update` - update the package metadata (this is necessary to see latest packages and should be done before installing)
 - `apt install $pkg` - install a package
 - `apt purge $x` - remove a package and its configuration (by default the configuration is left behind)
