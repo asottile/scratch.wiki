@@ -45,3 +45,4 @@
 - mocking with pytest
 - basics of docker
 - try / except best practices
+- tips for live streaming code
