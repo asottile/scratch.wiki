@@ -44,3 +44,4 @@
 - important data structures for interviews
 - mocking with pytest
 - basics of docker
+- try / except best practices
