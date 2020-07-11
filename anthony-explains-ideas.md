@@ -46,3 +46,4 @@
 - basics of docker
 - try / except best practices
 - tips for live streaming code
+- `__import__` builtin
