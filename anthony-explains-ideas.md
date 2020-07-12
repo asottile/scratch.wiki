@@ -39,7 +39,6 @@
 - `__init__.py`, (420, `__all__`, `*` imports, etc.)
 - "imports are side-effects" and `from x.y import z; z` vs `from x import y; y.z` and how that affects mocking
 - tab complete in repl / pdb
-- faq: stream deck
 - git cherry-pick
 - important data structures for interviews
 - mocking with pytest
