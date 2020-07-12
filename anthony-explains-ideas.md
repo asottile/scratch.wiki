@@ -47,3 +47,4 @@
 - try / except best practices
 - tips for live streaming code
 - `__import__` builtin
+- pytest-cov vs coverage+pytest
