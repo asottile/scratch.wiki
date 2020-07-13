@@ -47,3 +47,4 @@
 - tips for live streaming code
 - pytest-cov vs coverage+pytest
 - special paths: `.`, `..`, `~`, `~foo`
+- faq: 2-key keyboard
