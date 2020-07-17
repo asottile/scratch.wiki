@@ -47,3 +47,4 @@
 - tips for live streaming code
 - pytest-cov vs coverage+pytest
 - faq: 2-key keyboard
+- ^D
