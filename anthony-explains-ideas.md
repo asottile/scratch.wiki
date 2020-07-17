@@ -49,3 +49,4 @@
 - faq: 2-key keyboard
 - ^D
 - ellipsis in type annotations
+- intro to pytest
