@@ -48,3 +48,4 @@
 - pytest-cov vs coverage+pytest
 - faq: 2-key keyboard
 - ^D
+- ellipsis in type annotations
