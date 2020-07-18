@@ -49,3 +49,4 @@
 - faq: 2-key keyboard
 - ellipsis in type annotations
 - intro to pytest
+- commandline basics
