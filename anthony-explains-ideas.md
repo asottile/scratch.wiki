@@ -31,7 +31,6 @@
 - upgrading python versions
 - first argument annotation (self) mypy
 - oauth2 explanation
-- setuptools include_package_data
 - faq: job history
 - faq: education background
 - `__init__.py`, (420, `__all__`, `*` imports, etc.)
