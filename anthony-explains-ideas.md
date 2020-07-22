@@ -44,3 +44,4 @@
 - faq: 2-key keyboard
 - intro to pytest
 - commandline basics
+- basics of makefiles
