@@ -48,3 +48,4 @@
 - hash cache and `hash -r`
 - semver
 - `tox --devenv`
+- the `:` builtin in bash
