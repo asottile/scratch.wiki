@@ -1,7 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
 - update all my youtube descriptions
-- !bonkrank
 - automatically add FUNDING to my github repos
 - pytest test pollution plugin
 - pytest collection time profiling plugin
