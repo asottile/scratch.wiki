@@ -48,3 +48,6 @@
 - hash cache and `hash -r`
 - semver
 - setuptools entrypoints
+- regexes: named groups (positional, non-capturing, named)
+- regexes: back references
+- regexes: lookahead / lookbehind
