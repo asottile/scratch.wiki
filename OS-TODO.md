@@ -4,6 +4,6 @@ Things I want to work on, in a rough prioritization order
 - automatically add FUNDING to my github repos
 - pytest test pollution plugin
 - pytest collection time profiling plugin
-- i3m support in gnome-terminal
+- w3m support in gnome-terminal
 - [custom functions / importers tests for libsass](https://github.com/sass/libsass-python/pull/232#issuecomment-363266197)
 - OS migration-status (powered by all-repos)
