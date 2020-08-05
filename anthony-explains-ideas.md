@@ -51,3 +51,4 @@
 - regexes: named groups (positional, non-capturing, named)
 - regexes: back references
 - regexes: lookahead / lookbehind
+- faq: why don't you use zsh
