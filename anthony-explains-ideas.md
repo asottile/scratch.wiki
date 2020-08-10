@@ -51,3 +51,4 @@
 - regexes: lookahead / lookbehind
 - faq: why don't you use zsh
 - sql basics
+- `typing.Generator`
