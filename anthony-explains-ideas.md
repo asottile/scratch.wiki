@@ -55,3 +55,4 @@
 - introduction to flask
 - lambda flask app in aws
 - git add -p
+- tuple syntax
