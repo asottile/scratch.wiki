@@ -56,3 +56,4 @@
 - lambda flask app in aws
 - git add -p
 - tuple syntax
+- computer build
