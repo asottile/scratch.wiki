@@ -59,3 +59,4 @@
 - faq: computer build
 - faq: why do you mute your stream when typing passwords
 - pytest.fixture
+- coverage and ignoring coverage
