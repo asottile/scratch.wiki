@@ -44,7 +44,6 @@
 - intro to pytest
 - commandline basics
 - basics of makefiles
-- hash cache and `hash -r`
 - semver
 - setuptools entrypoints
 - regexes: back references
