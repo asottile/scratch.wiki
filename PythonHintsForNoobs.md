@@ -1,5 +1,5 @@
 ## Data types
-- `dict` and `set` are unordered types, This means iterating them, their keys, or their values is not well defined
+- `dict` (python<3.6) and `set` are unordered types, This means iterating them, their keys, or their values is not well defined
 - `list` and `tuple` are ordered types. Iterating them is well defined
 - `tuple` is immutable, it cannot be modified. If you want a mutable thing, use a `list` or `deque`
 
