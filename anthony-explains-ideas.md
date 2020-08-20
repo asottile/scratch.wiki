@@ -60,3 +60,4 @@
 - coverage and ignoring coverage
 - nyxiative: I want to see "how to make any keyboard more ergonomic" and you just break a cheapo Logitech keyboard over your knee, and start typing on the kinesis
 - add a directory to git
+- why should I end the file with a newline
