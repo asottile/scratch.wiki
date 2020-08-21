@@ -62,3 +62,4 @@
 - add a directory to git
 - why should I end the file with a newline
 - why do you split all your imports from one package to multiple lines and how do you sort them?
+- typing of exception types (tuple vs not)
