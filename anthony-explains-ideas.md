@@ -61,6 +61,5 @@
 - nyxiative: I want to see "how to make any keyboard more ergonomic" and you just break a cheapo Logitech keyboard over your knee, and start typing on the kinesis
 - why should I end the file with a newline
 - why do you split all your imports from one package to multiple lines and how do you sort them?
-- typing of exception types (tuple vs not)
 - rkj_: what's the best way of checking out branches from forks that are named the same as the upstream?
 - --ff-only
