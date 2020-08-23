@@ -9,7 +9,6 @@
 - immutability
 - intro to yaml
 - curses mouse integration
-- curses colors
 - asyncio
 - when to pin dependencies
 - `typing.Protocol` (pylang)
