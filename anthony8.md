@@ -78,3 +78,5 @@ for example
 ```python
 f'\\\\?\\{wat}'  # fr'\\?\{wat}'
 ```
+
+## prefer os.replace to os.rename
