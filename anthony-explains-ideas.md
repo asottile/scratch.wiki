@@ -61,3 +61,4 @@
 - --ff-only
 - faq: kinesis keyboard
 - wat: Permission Denied as root
+- chmod and modes
