@@ -1,6 +1,7 @@
 Things I want to work on, in a rough prioritization order
 
 - un-follow bot
+- argparse mypy plugin
 - update all my youtube descriptions
 - automatically add FUNDING to my github repos
 - pytest test pollution plugin
