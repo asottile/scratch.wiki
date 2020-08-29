@@ -64,4 +64,4 @@
 - chmod and modes
 - default parameters at import time
 - namedtuple
-- plain text patch emails
+- plain text patch emails https://twitter.com/FiloSottile/status/1299756552988110851
