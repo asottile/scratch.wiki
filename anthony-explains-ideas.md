@@ -63,3 +63,4 @@
 - wat: Permission Denied as root
 - chmod and modes
 - default parameters at import time
+- namedtuple
