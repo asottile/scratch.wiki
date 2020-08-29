@@ -64,3 +64,4 @@
 - chmod and modes
 - default parameters at import time
 - namedtuple
+- plain text patch emails
