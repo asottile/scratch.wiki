@@ -43,7 +43,6 @@
 - intro to pytest
 - commandline basics
 - basics of makefiles
-- semver
 - setuptools entrypoints
 - regexes: back references
 - regexes: lookahead / lookbehind
