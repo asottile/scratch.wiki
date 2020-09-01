@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- rewrite js github actions in yaml
 - un-follow bot
 - argparse mypy plugin
 - update all my youtube descriptions
