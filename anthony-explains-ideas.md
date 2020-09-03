@@ -63,4 +63,3 @@
 - namedtuple
 - plain text patch emails https://twitter.com/FiloSottile/status/1299756552988110851
 - typing: difference between `x: X` and `x: Type[X]`
-- making regexes not match themselves (`ps -ef | grep babi`)
