@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- update my mypy config to error on unused type ignores (and other stricter settings)
 - auto noqa formatter
 - rewrite js github actions in yaml
 - un-follow bot
