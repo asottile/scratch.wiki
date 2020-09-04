@@ -64,3 +64,4 @@
 - plain text patch emails https://twitter.com/FiloSottile/status/1299756552988110851
 - typing: difference between `x: X` and `x: Type[X]`
 - `functools.partial`
+- thedumbengineer: I have a question about git. What are these comments git pull prune, git show and git patch, I think you just did. These are new
