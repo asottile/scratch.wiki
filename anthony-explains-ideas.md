@@ -65,3 +65,4 @@
 - `functools.partial`
 - thedumbengineer: I have a question about git. What are these comments ~git pull prune~, git show and git patch, I think you just did. These are new
 - git commit with multiple -m switches
+- \_\_future\_\_ annotations
