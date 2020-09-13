@@ -14,6 +14,10 @@ type `^r` again to search past the current match
 
 Like `fc`, but type `^xe` while typing a command to edit it in an editor.  note that it must be typed in one chord (like emacs)
 
+If you want to use your favorite editor with `fc`, set one of the following environment variables:
+`Bash attempts to invoke $VISUAL, $EDITOR, and emacs as the editor, in that order.` (from `man bash`)
+To cancel the execution of the command while in the editor, you should exit it with a non-zero code or delete the command text.
+
 ### bash: `!!`
 
 A substitution which contains the previous command, some useful invocations:
