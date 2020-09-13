@@ -1,8 +1,9 @@
 Things I want to work on, in a rough prioritization order
 
+- chat bot periodic messages for sponsored stream
 - update my mypy config to error on unused type ignores (and other stricter settings)
 - auto noqa formatter
-- rewrite js github actions in yaml
+- rewrite pre-commit/action in yaml
   - `::group group name here`
   - `::endgroup`
   - `::add-path /path/here`
