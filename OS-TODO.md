@@ -3,6 +3,9 @@ Things I want to work on, in a rough prioritization order
 - update my mypy config to error on unused type ignores (and other stricter settings)
 - auto noqa formatter
 - rewrite js github actions in yaml
+  - `::group group name here`
+  - `::endgroup`
+  - `::add-path /path/here`
 - un-follow bot
 - argparse mypy plugin
 - update all my youtube descriptions
