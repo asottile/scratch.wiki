@@ -66,3 +66,4 @@
 - git commit with multiple -m switches
 - \_\_future\_\_ annotations
 - merge conflict resolution
+- testing functools.lru_cache
