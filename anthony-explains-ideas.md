@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- `breakpoint()` / `pdb`
 - context managers
 - disassembler
 - `*splat` / `**splat`
@@ -64,3 +63,4 @@
 - thedumbengineer: I have a question about git. What are these comments ~git pull prune~, git show and git patch, I think you just did. These are new
 - \_\_future\_\_ annotations
 - merge conflict resolution
+- advanced usage of `breakpoint()`
