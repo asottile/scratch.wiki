@@ -64,3 +64,4 @@
 - \_\_future\_\_ annotations
 - merge conflict resolution
 - advanced usage of `breakpoint()`
+- typing a custom mutable sequence
