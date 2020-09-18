@@ -1,6 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
-- air quality chat command
+- ML to recover passwords from stream audio
 - chat bot periodic messages for sponsored stream
 - update my mypy config to error on unused type ignores (and other stricter settings)
 - auto noqa formatter
