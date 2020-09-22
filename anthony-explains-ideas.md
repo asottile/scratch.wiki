@@ -58,7 +58,6 @@
 - --ff-only
 - wat: Permission Denied as root
 - default parameters at import time
-- namedtuple
 - `functools.partial`
 - \_\_future\_\_ annotations
 - merge conflict resolution
