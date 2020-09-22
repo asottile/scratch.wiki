@@ -65,4 +65,3 @@
 - merge conflict resolution
 - advanced usage of `breakpoint()`
 - typing a custom mutable sequence
-- `pytest.mark.usefixtures` vs just a function argument
