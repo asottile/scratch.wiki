@@ -59,7 +59,6 @@
 - wat: Permission Denied as root
 - default parameters at import time
 - `functools.partial`
-- \_\_future\_\_ annotations
 - merge conflict resolution
 - advanced usage of `breakpoint()`
 - typing a custom mutable sequence
