@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- better pprint again
 - TypedDict from json blob generator
 - ML to recover passwords from stream audio
 - chat bot periodic messages for sponsored stream
