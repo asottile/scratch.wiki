@@ -63,4 +63,4 @@
 - advanced usage of `breakpoint()`
 - typing a custom mutable sequence
 - faq: cat gifs
-- why does deleting files make the image bigger
+- docker: why does deleting files make the image bigger
