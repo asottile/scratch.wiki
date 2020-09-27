@@ -64,4 +64,3 @@
 - typing a custom mutable sequence
 - faq: cat gifs
 - docker: why does deleting files make the image bigger
-- why backslash at beginning of tqs
