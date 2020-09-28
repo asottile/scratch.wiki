@@ -66,3 +66,4 @@
 - typing a \@property
 - raw strings
 - dir()
+- making a windows exe from t32 (distlib)
