@@ -66,5 +66,4 @@
 - typing a \@property
 - raw strings
 - dir()
-- debianlikes (why dist-packages)
 - how to pretend a package isn't installed in test
