@@ -67,3 +67,5 @@
 - raw strings
 - dir()
 - making a windows exe from t32 (distlib)
+- debianlikes (why distutils)
+- how to pretend a package isn't installed in test
