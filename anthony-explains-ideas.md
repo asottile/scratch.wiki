@@ -66,6 +66,5 @@
 - typing a \@property
 - raw strings
 - dir()
-- making a windows exe from t32 (distlib)
-- debianlikes (why distutils)
+- debianlikes (why dist-packages)
 - how to pretend a package isn't installed in test
