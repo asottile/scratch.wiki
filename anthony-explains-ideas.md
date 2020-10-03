@@ -66,3 +66,4 @@
 - typing a \@property
 - raw strings
 - dir()
+- prefer tuples to lists
