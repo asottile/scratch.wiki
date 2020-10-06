@@ -23,3 +23,7 @@ for example, importlib-metadata in python3.8
 ### add pgo to deadsnakes
 
 ### add next alpha1 to deadsnakes
+
+### update azure pipeline templates
+
+for example [this PR](https://github.com/asottile/azure-pipeline-templates/pull/35)
