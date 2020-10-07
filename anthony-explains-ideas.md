@@ -72,3 +72,4 @@
 - dealing with re.match return type
 - podman vs docker
 - why passwords in commands is not secure
+- editable installs
