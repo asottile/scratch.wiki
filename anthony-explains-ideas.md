@@ -65,7 +65,6 @@
 - docker: why does deleting files make the image bigger
 - typing a \@property
 - raw strings
-- dir()
 - prefer tuples to lists
 - logging
 - dataclasses vs attrs
