@@ -67,6 +67,5 @@
 - raw strings
 - dir()
 - prefer tuples to lists
-- main() -> int vs main() -> None
 - logging
 - dataclasses vs attrs
