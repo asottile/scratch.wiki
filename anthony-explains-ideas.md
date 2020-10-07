@@ -70,3 +70,4 @@
 - dataclasses vs attrs
 - recursive types in mypy
 - dealing with re.match return type
+- podman vs docker
