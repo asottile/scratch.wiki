@@ -68,3 +68,4 @@
 - prefer tuples to lists
 - logging
 - dataclasses vs attrs
+- recursive types in mypy
