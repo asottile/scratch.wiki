@@ -73,3 +73,4 @@
 - podman vs docker
 - why passwords in commands is not secure
 - editable installs
+- read only properties with data hiding
