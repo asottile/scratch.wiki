@@ -74,3 +74,4 @@
 - why passwords in commands is not secure
 - editable installs
 - read only properties with data hiding
+- function store_const argparse pattern
