@@ -78,3 +78,4 @@
 - `<<<`
 - `<<HEREDOCS`
 - what is the /opt directory
+- any / all
