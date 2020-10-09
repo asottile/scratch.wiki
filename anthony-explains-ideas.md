@@ -82,3 +82,4 @@
 - trailing comma in assignment
 - namedtuple default values
 - \_\_slots\_\_
+- why \_\_slots\_\_ = () on namedtuples
