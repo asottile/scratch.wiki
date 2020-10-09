@@ -77,3 +77,4 @@
 - function store_const argparse pattern
 - `<<<`
 - `<<HEREDOCS`
+- what is the /opt directory
