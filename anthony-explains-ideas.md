@@ -76,3 +76,4 @@
 - read only properties with data hiding
 - function store_const argparse pattern
 - `<<<`
+- `<<HEREDOCS`
