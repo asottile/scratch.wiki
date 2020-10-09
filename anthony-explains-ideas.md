@@ -79,3 +79,4 @@
 - `<<HEREDOCS`
 - what is the /opt directory
 - any / all
+- trailing comma in assignment
