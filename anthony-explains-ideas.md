@@ -81,3 +81,4 @@
 - any / all
 - trailing comma in assignment
 - namedtuple default values
+- \_\_slots\_\_
