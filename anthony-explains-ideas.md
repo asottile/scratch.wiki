@@ -1,6 +1,6 @@
 (arbitrarily ordered, don't worry!)
 
-- context managers
+- context managers (3 wids? class with `__enter__` + `__exit__`, using `@contextmanager`, how `@contextmanager` works under the hood)
 - disassembler
 - `*splat` / `**splat`
 - simple python dockerfile
