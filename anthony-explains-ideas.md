@@ -83,3 +83,4 @@
 - only show main line commits (even with merge workflow)
 - monkeypatch
 - list.sort vs sorted
+- detecting and fixing test pollution
