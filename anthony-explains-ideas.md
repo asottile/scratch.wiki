@@ -85,3 +85,4 @@
 - list.sort vs sorted
 - detecting and fixing test pollution
 - docker build --pull
+- generators
