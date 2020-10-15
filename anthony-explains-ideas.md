@@ -74,7 +74,6 @@
 - function store_const argparse pattern
 - `<<HEREDOCS`
 - any / all
-- why \_\_slots\_\_ = () on namedtuples
 - monkeypatch
 - detecting and fixing test pollution
 - docker build --pull
