@@ -72,7 +72,6 @@
 - editable installs
 - read only properties with data hiding
 - function store_const argparse pattern
-- `<<<`
 - `<<HEREDOCS`
 - any / all
 - \_\_slots\_\_
