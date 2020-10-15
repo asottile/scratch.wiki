@@ -69,7 +69,6 @@
 - dataclasses vs attrs
 - recursive types in mypy
 - podman vs docker
-- editable installs
 - read only properties with data hiding
 - function store_const argparse pattern
 - `<<HEREDOCS`
