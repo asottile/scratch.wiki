@@ -76,7 +76,6 @@
 - `<<HEREDOCS`
 - what is the /opt directory
 - any / all
-- namedtuple default values
 - \_\_slots\_\_
 - why \_\_slots\_\_ = () on namedtuples
 - only show main line commits (even with merge workflow)
