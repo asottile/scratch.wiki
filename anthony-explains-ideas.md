@@ -74,7 +74,6 @@
 - function store_const argparse pattern
 - `<<<`
 - `<<HEREDOCS`
-- what is the /opt directory
 - any / all
 - \_\_slots\_\_
 - why \_\_slots\_\_ = () on namedtuples
