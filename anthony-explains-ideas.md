@@ -77,3 +77,4 @@
 - detecting and fixing test pollution
 - docker build --pull
 - typing Final
+- difference between len(...) and .\_\_len\_\_()
