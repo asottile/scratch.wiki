@@ -78,4 +78,3 @@
 - docker build --pull
 - typing Final
 - difference between len(...) and .\_\_len\_\_()
-- do type annotations make code faster?
