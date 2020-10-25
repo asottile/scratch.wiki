@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- gm script for branch rebase
 - explains ideas => issues
 - better pprint again
 - TypedDict from json blob generator
