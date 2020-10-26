@@ -78,3 +78,4 @@
 - typing Final
 - difference between len(...) and .\_\_len\_\_()
 - faster git clone with --depth=1
+- git diff with three dots
