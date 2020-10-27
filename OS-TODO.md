@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- cron explains playlist github
 - gm script for branch rebase
 - explains ideas => issues
 - better pprint again
