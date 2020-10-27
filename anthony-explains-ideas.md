@@ -63,7 +63,6 @@
 - advanced usage of `breakpoint()`
 - typing a custom mutable sequence
 - docker: why does deleting files make the image bigger
-- raw strings
 - prefer tuples to lists
 - logging
 - dataclasses vs attrs
