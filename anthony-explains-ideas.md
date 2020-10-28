@@ -75,3 +75,4 @@
 - detecting and fixing test pollution
 - docker build --pull
 - defaultdict
+- git clean -fxfd
