@@ -76,3 +76,4 @@
 - docker build --pull
 - defaultdict
 - git clean -fxfd
+- always run docker with --rm
