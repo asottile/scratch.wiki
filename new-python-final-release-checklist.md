@@ -10,12 +10,6 @@ for example [this PR](https://github.com/asottile/setuptools-golang/pull/40)
 
 for example [this PR](https://github.com/asottile/flake8-typing-imports/pull/22)
 
-### rebuild binary wheels
-
-- future-breakpoint
-- pyterminalsize
-- libsass
-
 ### replace backports where necessary
 
 for example, importlib-metadata in python3.8
