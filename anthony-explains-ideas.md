@@ -77,3 +77,4 @@
 - defaultdict
 - git clean -fxfd
 - always run docker with --rm
+- staticmethod classmethod
