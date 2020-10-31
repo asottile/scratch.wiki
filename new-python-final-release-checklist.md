@@ -13,7 +13,6 @@ for example [this PR](https://github.com/asottile/flake8-typing-imports/pull/22)
 ### rebuild binary wheels
 
 - future-breakpoint
-- onigurumacffi
 - pyterminalsize
 - libsass
 
