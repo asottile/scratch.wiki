@@ -74,6 +74,5 @@
 - monkeypatch
 - detecting and fixing test pollution
 - docker build --pull
-- git clean -fxfd
 - always run docker with --rm
 - staticmethod classmethod
