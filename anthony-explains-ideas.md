@@ -82,3 +82,4 @@
 - local offline pypi
 - public / private keys
 - tail recursion
+- comprehensions
