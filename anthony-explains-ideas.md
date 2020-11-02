@@ -77,3 +77,4 @@
 - always run docker with --rm
 - staticmethod classmethod
 - relative imports
+- module level getattr
