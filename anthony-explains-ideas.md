@@ -76,3 +76,4 @@
 - docker build --pull
 - always run docker with --rm
 - staticmethod classmethod
+- relative imports
