@@ -79,3 +79,4 @@
 - relative imports
 - module level getattr
 - type aliases
+- local offline pypi
