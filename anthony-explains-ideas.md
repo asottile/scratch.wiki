@@ -78,3 +78,4 @@
 - staticmethod classmethod
 - relative imports
 - module level getattr
+- type aliases
