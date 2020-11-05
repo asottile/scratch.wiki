@@ -40,7 +40,6 @@
 - intro to pytest
 - commandline basics
 - basics of makefiles
-- setuptools entrypoints
 - regexes: back references
 - regexes: lookahead / lookbehind
 - faq: why don't you use zsh
