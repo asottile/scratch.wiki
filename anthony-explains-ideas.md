@@ -84,3 +84,4 @@
 - comprehensions
 - banker's rounding
 - booleans are ints
+- collections.Counter
