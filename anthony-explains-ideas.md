@@ -83,4 +83,3 @@
 - tail recursion
 - comprehensions
 - booleans are ints
-- collections.Counter
