@@ -82,6 +82,5 @@
 - public / private keys
 - tail recursion
 - comprehensions
-- banker's rounding
 - booleans are ints
 - collections.Counter
