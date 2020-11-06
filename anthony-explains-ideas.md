@@ -85,3 +85,4 @@
 - subprocess module
 - what is a git tag
 - typing variable arguments \*args \*\*kwargs
+- SimpleNamespace
