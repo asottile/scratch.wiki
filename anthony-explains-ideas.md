@@ -83,3 +83,4 @@
 - comprehensions
 - booleans are ints
 - subprocess module
+- what is a git tag
