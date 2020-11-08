@@ -83,4 +83,3 @@
 - comprehensions
 - booleans are ints
 - subprocess module
-- typing variable arguments \*args \*\*kwargs
