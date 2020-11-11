@@ -85,3 +85,4 @@
 - subprocess module
 - argparse: parse_known_args
 - descriptors
+- queue, heapq, deque
