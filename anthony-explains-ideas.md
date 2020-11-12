@@ -32,7 +32,6 @@
 - "imports are side-effects" and `from x.y import z; z` vs `from x import y; y.z` and how that affects mocking
 - important data structures for interviews
 - mocking with pytest
-- basics of docker
 - try / except best practices
 - tips for live streaming code
 - pytest-cov vs coverage+pytest
@@ -71,7 +70,6 @@
 - monkeypatch
 - detecting and fixing test pollution
 - docker build --pull
-- always run docker with --rm
 - staticmethod classmethod
 - relative imports
 - module level getattr
