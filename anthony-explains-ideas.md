@@ -83,6 +83,5 @@
 - argparse: parse_known_args
 - descriptors
 - queue, heapq, deque
-- why asset urls have weird hex things in them
 - bisect
 - 2s complement
