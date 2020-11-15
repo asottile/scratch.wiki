@@ -3,7 +3,6 @@
 - disassembler
 - `*splat` / `**splat`
 - simple python dockerfile
-- cffi
 - immutability
 - intro to yaml
 - curses mouse integration
