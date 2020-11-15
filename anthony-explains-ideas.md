@@ -84,6 +84,5 @@
 - descriptors
 - queue, heapq, deque
 - why asset urls have weird hex things in them
-- watch
 - bisect
 - 2s complement
