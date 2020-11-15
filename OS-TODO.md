@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- npm install pre-commit-py
 - gm script for branch rebase
 - explains ideas => issues
 - better pprint again
