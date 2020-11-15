@@ -86,3 +86,4 @@
 - what is sass vs scss
 - why asset urls have weird hex things in them
 - watch
+- bisect
