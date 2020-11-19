@@ -85,4 +85,3 @@
 - bisect
 - 2s complement
 - customizing command-not-found
-- naming convention leading underscore
