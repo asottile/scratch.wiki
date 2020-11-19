@@ -68,7 +68,6 @@
 - any / all
 - monkeypatch
 - detecting and fixing test pollution
-- docker build --pull
 - staticmethod classmethod
 - relative imports
 - module level getattr
