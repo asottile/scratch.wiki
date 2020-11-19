@@ -84,4 +84,3 @@
 - queue, heapq, deque
 - bisect
 - 2s complement
-- customizing command-not-found
