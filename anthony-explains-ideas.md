@@ -85,3 +85,4 @@
 - 2s complement
 - naming convention leading underscore
 - exec vs subprocess
+- os.system vs subprocess
