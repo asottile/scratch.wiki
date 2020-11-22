@@ -83,4 +83,3 @@
 - bisect
 - 2s complement
 - naming convention leading underscore
-- exec vs subprocess
