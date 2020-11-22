@@ -75,7 +75,6 @@
 - local offline pypi
 - public / private keys
 - tail recursion
-- comprehensions
 - booleans are ints
 - subprocess module
 - argparse: parse_known_args
