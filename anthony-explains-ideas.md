@@ -82,5 +82,4 @@
 - bisect
 - 2s complement
 - naming convention leading underscore
-- custom tab size github
 - Literal
