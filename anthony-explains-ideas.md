@@ -83,3 +83,4 @@
 - 2s complement
 - naming convention leading underscore
 - Literal
+- atomic
