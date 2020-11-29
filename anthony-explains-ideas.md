@@ -83,7 +83,6 @@
 - 2s complement
 - naming convention leading underscore
 - Literal
-- atomic
 - nonlocal
 - hookwrappers
 - python path sadness
