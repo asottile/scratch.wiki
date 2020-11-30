@@ -82,6 +82,5 @@
 - bisect
 - 2s complement
 - naming convention leading underscore
-- Literal
 - hookwrappers
 - python path sadness
