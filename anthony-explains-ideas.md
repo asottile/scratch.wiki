@@ -87,3 +87,5 @@
 - less
 - useful git alias for git git git git git
 - nested functions / classes
+- ExitStack
+- ^\\
