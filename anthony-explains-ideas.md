@@ -79,7 +79,6 @@
 - argparse: parse_known_args
 - descriptors
 - queue, heapq, deque
-- bisect
 - naming convention leading underscore
 - hookwrappers
 - python path sadness
