@@ -86,3 +86,4 @@
 - nested functions / classes
 - ExitStack
 - ^\\
+- stacked parametrize
