@@ -87,3 +87,4 @@
 - ExitStack
 - ^\\
 - stacked parametrize
+- Protocol + runtime_checkable
