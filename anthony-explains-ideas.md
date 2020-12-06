@@ -85,5 +85,4 @@
 - less
 - nested functions / classes
 - ExitStack
-- ^\\
 - Protocol + runtime_checkable
