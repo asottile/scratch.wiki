@@ -86,5 +86,4 @@
 - nested functions / classes
 - ExitStack
 - ^\\
-- stacked parametrize
 - Protocol + runtime_checkable
