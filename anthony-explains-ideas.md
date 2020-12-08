@@ -82,7 +82,6 @@
 - naming convention leading underscore
 - hookwrappers
 - python path sadness
-- less
 - nested functions / classes
 - ExitStack
 - Protocol + runtime_checkable
