@@ -72,7 +72,7 @@ $ grep -l -r '^v[tab]' .
 
 pressing `[y]` on a github page will give you a permalink
 
-### ssh: `~.`
+### ssh: `[enter]~.`
 
 When an ssh session is stuck, you can type this combination and it will disconnect.  `~?` shows the other things ssh recognizes but I don't think they're that useful
 
