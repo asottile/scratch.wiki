@@ -79,7 +79,6 @@
 - argparse: parse_known_args
 - descriptors
 - queue, heapq, deque
-- naming convention leading underscore
 - hookwrappers
 - python path sadness
 - nested functions / classes
