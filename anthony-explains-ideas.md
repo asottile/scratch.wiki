@@ -84,3 +84,5 @@
 - Protocol + runtime_checkable
 - -C to use git in different dir
 - pushd / popd
+- cd -
+- python3 numeric underscore literals
