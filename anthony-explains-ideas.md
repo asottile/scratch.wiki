@@ -82,6 +82,5 @@
 - nested functions / classes
 - ExitStack
 - Protocol + runtime_checkable
-- -C to use git in different dir
 - pushd / popd
 - cd -
