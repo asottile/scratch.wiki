@@ -82,5 +82,4 @@
 - nested functions / classes
 - ExitStack
 - Protocol + runtime_checkable
-- pushd / popd
 - cd -
