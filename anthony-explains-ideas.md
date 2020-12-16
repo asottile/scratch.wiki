@@ -81,4 +81,3 @@
 - python path sadness
 - nested functions / classes
 - ExitStack
-- Protocol + runtime_checkable
