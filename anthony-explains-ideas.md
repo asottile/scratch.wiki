@@ -79,4 +79,3 @@
 - hookwrappers
 - python path sadness
 - nested functions / classes
-- ExitStack
