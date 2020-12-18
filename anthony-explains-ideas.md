@@ -81,3 +81,4 @@
 - nested functions / classes
 - git branch --merged
 - sixel
+- git lfs
