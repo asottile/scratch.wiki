@@ -82,3 +82,4 @@
 - git branch --merged
 - sixel
 - git lfs
+- deque
