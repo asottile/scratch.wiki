@@ -80,3 +80,8 @@
 - python path sadness
 - nested functions / classes
 - git lfs
+- managing backported packages
+- all about sets
+- all about lists
+- all about tuples
+- all about strings
