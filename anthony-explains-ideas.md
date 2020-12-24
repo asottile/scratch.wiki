@@ -79,5 +79,4 @@
 - hookwrappers
 - python path sadness
 - nested functions / classes
-- git branch --merged
 - git lfs
