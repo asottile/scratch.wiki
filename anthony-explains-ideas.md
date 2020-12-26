@@ -85,5 +85,5 @@
 - all about lists
 - all about tuples
 - all about strings
-- class decorators
-- class decorators
+- decorators that are classes
+- decorators that decorate classes
