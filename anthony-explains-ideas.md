@@ -75,7 +75,7 @@
 - booleans are ints
 - subprocess module
 - descriptors
-- queue, heapq, deque
+- queue, heapq
 - hookwrappers
 - python path sadness
 - nested functions / classes
