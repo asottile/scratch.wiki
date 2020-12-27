@@ -79,7 +79,6 @@
 - hookwrappers
 - python path sadness
 - nested functions / classes
-- git lfs
 - managing backported packages
 - all about sets
 - all about lists
