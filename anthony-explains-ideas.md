@@ -85,3 +85,4 @@
 - all about tuples
 - all about strings
 - xargs
+- function scoping except for except lol
