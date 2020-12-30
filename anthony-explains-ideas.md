@@ -55,7 +55,6 @@
 - `functools.partial`
 - merge conflict resolution
 - typing a custom mutable sequence
-- docker: why does deleting files make the image bigger
 - prefer tuples to lists
 - logging
 - dataclasses vs attrs
