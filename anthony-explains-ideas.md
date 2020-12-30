@@ -84,3 +84,4 @@
 - all about strings
 - xargs
 - euxo pipefail
+- xclip / pbcopy
