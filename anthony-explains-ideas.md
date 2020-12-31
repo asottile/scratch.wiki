@@ -85,3 +85,4 @@
 - xargs
 - euxo pipefail
 - xclip / pbcopy
+- rlwrap
