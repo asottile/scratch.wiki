@@ -85,3 +85,4 @@
 - euxo pipefail
 - xclip / pbcopy
 - rlwrap
+- find
