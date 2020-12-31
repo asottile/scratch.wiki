@@ -82,7 +82,6 @@
 - all about lists
 - all about tuples
 - all about strings
-- euxo pipefail
 - xclip / pbcopy
 - rlwrap
 - find
