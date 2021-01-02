@@ -85,3 +85,4 @@
 - xclip / pbcopy
 - rlwrap
 - find
+- boolean trap
