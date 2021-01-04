@@ -84,4 +84,4 @@
 - xclip / pbcopy
 - rlwrap
 - find
-- boolean trap
+- basics of sed
