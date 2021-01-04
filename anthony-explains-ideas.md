@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- disassembler
 - `*splat` / `**splat`
 - simple python dockerfile
 - immutability
