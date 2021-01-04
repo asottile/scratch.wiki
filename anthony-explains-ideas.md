@@ -85,3 +85,4 @@
 - rlwrap
 - find
 - basics of sed
+- difference between OrderedDict and dict in modern python
