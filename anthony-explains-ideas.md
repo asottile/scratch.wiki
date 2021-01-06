@@ -89,3 +89,4 @@
 - interview question swapping 4 and 7
 - decorator stacking
 - wc command
+- python easter eggs
