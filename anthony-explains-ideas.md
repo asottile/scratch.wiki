@@ -86,3 +86,4 @@
 - find
 - basics of sed
 - difference between OrderedDict and dict in modern python
+- interview question swapping 4 and 7
