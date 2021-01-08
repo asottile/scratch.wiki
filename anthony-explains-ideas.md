@@ -90,3 +90,4 @@
 - decorator stacking
 - wc command
 - python easter eggs
+- gdb debugging python
