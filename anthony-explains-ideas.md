@@ -91,3 +91,4 @@
 - wc command
 - python easter eggs
 - gdb debugging python
+- generic vs concrete parameters for apis
