@@ -85,7 +85,6 @@
 - rlwrap
 - find
 - basics of sed
-- difference between OrderedDict and dict in modern python
 - decorator stacking
 - python easter eggs
 - generic vs concrete parameters for apis
