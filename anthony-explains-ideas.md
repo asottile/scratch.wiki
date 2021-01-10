@@ -88,7 +88,6 @@
 - difference between OrderedDict and dict in modern python
 - interview question swapping 4 and 7
 - decorator stacking
-- wc command
 - python easter eggs
 - gdb debugging python
 - generic vs concrete parameters for apis
