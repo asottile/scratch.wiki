@@ -89,3 +89,4 @@
 - python easter eggs
 - generic vs concrete parameters for apis
 - circular types
+- bash test
