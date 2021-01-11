@@ -90,3 +90,4 @@
 - generic vs concrete parameters for apis
 - circular types
 - bash test
+- ls -d
