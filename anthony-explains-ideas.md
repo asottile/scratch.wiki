@@ -85,7 +85,6 @@
 - rlwrap
 - find
 - basics of sed
-- decorator stacking
 - python easter eggs
 - generic vs concrete parameters for apis
 - circular types
