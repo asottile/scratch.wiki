@@ -91,3 +91,4 @@
 - circular types
 - bash test
 - ls -d
+- enums
