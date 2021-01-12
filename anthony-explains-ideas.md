@@ -87,7 +87,6 @@
 - basics of sed
 - python easter eggs (import this, barry_as_FLUFL, `__hello__` / `__phello__`)
 - generic vs concrete parameters for apis
-- circular types
 - bash test
 - ls -d
 - enums
