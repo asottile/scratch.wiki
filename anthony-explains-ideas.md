@@ -91,3 +91,4 @@
 - ls -d
 - enums
 - `fold` command (wrapping text)
+- dynamic programming
