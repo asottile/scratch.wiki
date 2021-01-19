@@ -90,4 +90,3 @@
 - bash test
 - ls -d
 - enums
-- `fold` command (wrapping text)
