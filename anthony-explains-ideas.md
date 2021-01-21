@@ -89,4 +89,3 @@
 - generic vs concrete parameters for apis
 - bash test
 - enums
-- how to find python source
