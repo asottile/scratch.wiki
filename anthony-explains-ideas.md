@@ -90,3 +90,4 @@
 - bash test
 - enums
 - why is `-m site` slower than `-c 'import site`
+- dict() vs {}
