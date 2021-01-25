@@ -89,6 +89,5 @@
 - generic vs concrete parameters for apis
 - bash test
 - enums
-- why is `-m site` slower than `-c 'import site`
 - dict() vs {}
 - hashability
