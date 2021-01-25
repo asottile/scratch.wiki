@@ -89,5 +89,4 @@
 - generic vs concrete parameters for apis
 - bash test
 - enums
-- dict() vs {}
 - hashability
