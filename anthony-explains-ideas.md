@@ -89,3 +89,4 @@
 - bash test
 - enums
 - hashability
+- filesystem basics
