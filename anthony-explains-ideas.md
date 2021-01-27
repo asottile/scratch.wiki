@@ -90,4 +90,3 @@
 - bash test
 - enums
 - hashability
-- hexdump
