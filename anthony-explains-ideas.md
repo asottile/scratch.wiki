@@ -61,7 +61,6 @@
 - podman vs docker
 - read only properties with data hiding
 - function store_const argparse pattern
-- any / all
 - monkeypatch
 - detecting and fixing test pollution
 - staticmethod classmethod
