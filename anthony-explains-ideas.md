@@ -86,7 +86,6 @@
 - basics of sed
 - python easter eggs (import this, barry_as_FLUFL)
 - generic vs concrete parameters for apis
-- bash test
 - enums
 - hashability
 - filesystem basics
