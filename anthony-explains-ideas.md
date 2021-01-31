@@ -93,3 +93,4 @@
 - time.monotonic
 - git grep
 - xfail vs skip vs pass vs fail vs xpass
+- `str("native string")` hack for pytho n2
