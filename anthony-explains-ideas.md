@@ -89,5 +89,4 @@
 - enums
 - hashability
 - filesystem basics
-- git grep
 - xfail vs skip vs pass vs fail vs xpass
