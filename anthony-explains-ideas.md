@@ -89,6 +89,5 @@
 - enums
 - hashability
 - filesystem basics
-- time.monotonic
 - git grep
 - xfail vs skip vs pass vs fail vs xpass
