@@ -88,3 +88,4 @@
 - hashability
 - filesystem basics
 - xfail vs skip vs pass vs fail vs xpass
+- super
