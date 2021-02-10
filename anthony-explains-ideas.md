@@ -89,6 +89,5 @@
 - xfail vs skip vs pass vs fail vs xpass
 - super
 - interview questions: anagrams
-- assert statement
 - UUOC
 - shlex split / quote
