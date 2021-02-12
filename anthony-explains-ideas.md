@@ -90,3 +90,4 @@
 - super
 - interview questions: anagrams
 - UUOC
+- how to force mypy to think a key exists
