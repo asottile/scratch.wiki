@@ -84,7 +84,6 @@
 - python easter eggs (import this, barry_as_FLUFL, \_\_peg_parser\_\_)
 - generic vs concrete parameters for apis
 - enums
-- hashability
 - filesystem basics
 - xfail vs skip vs pass vs fail vs xpass
 - super
