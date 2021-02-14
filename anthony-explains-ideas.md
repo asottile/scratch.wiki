@@ -81,7 +81,7 @@
 - xclip / pbcopy
 - rlwrap
 - find
-- python easter eggs (import this, barry_as_FLUFL, __peg_parser__)
+- python easter eggs (import this, barry_as_FLUFL, \_\_peg_parser\_\_)
 - generic vs concrete parameters for apis
 - enums
 - hashability
