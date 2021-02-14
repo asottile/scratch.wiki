@@ -90,7 +90,6 @@
 - interview questions: anagrams
 - UUOC
 - how to force mypy to think a key exists
-- object() as a singleton
 - GIL
 - terraform
 - submodules
