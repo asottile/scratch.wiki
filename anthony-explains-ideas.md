@@ -8,7 +8,6 @@
 - when to pin dependencies
 - python 0
 - why asottile dislikes pathlib
-- git rebase -i
 - bashrc vs bash_profile
 - multi stage docker builds
 - project setup
