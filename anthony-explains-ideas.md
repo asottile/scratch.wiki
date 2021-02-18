@@ -91,4 +91,3 @@
 - how to force mypy to think a key exists
 - GIL
 - submodules
-- capsys / fd
