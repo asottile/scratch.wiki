@@ -91,6 +91,5 @@
 - UUOC
 - how to force mypy to think a key exists
 - GIL
-- terraform
 - submodules
 - capsys / fd
