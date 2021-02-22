@@ -96,3 +96,4 @@
 - `NotImplemented` vs `NotImplementedError`
 - Any vs object
 - creating pyi files for missing stubs
+- difference between except and isinstance https://i.fluffy.cc/NC3w83TSR3qpcN43b4N7FRd44FLPHSJz.html
