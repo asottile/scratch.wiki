@@ -95,4 +95,3 @@
 - pep 634
 - `NotImplemented` vs `NotImplementedError`
 - Any vs object
-- creating pyi files for missing stubs
