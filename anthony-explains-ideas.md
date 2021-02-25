@@ -96,3 +96,4 @@
 - `NotImplemented` vs `NotImplementedError`
 - Any vs object
 - pgrep / pkill
+- fixing PS1 colored width
