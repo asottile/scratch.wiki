@@ -95,3 +95,4 @@
 - pep 634
 - `NotImplemented` vs `NotImplementedError`
 - Any vs object
+- pgrep / pkill
