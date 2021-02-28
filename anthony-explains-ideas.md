@@ -94,6 +94,5 @@
 - redo GHA video with set-env changes
 - Any vs object
 - pgrep / pkill
-- distributed library stubs
 - memoryview
 - correct apt-get install line in docker
