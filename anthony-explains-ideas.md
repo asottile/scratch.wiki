@@ -99,3 +99,4 @@
 - fixing PS1 colored width
 - distributed library stubs
 - memoryview
+- correct apt-get install line in docker
