@@ -86,7 +86,6 @@
 - filesystem basics
 - xfail vs skip vs pass vs fail vs xpass
 - super
-- interview questions: anagrams
 - UUOC
 - how to force mypy to think a key exists
 - GIL
