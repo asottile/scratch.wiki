@@ -96,7 +96,6 @@
 - `NotImplemented` vs `NotImplementedError`
 - Any vs object
 - pgrep / pkill
-- fixing PS1 colored width
 - distributed library stubs
 - memoryview
 - correct apt-get install line in docker
