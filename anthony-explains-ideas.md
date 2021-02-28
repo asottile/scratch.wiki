@@ -48,7 +48,6 @@
 - --ff-only
 - wat: Permission Denied as root
 - default parameters at import time
-- `functools.partial`
 - merge conflict resolution
 - typing a custom mutable sequence
 - prefer tuples to lists
