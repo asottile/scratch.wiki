@@ -92,7 +92,6 @@
 - GIL
 - submodules
 - redo GHA video with set-env changes
-- `NotImplemented` vs `NotImplementedError`
 - Any vs object
 - pgrep / pkill
 - distributed library stubs
