@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- purge crufty python 2 code, `all-repos-grep mkdtemp -- '*.py'`
 - purge crufty python 2 C code, `all-repos-grep PY_MAJOR_VERSION -- '*.c'`
 - npm install pre-commit-py
 - gm script for branch rebase
