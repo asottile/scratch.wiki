@@ -92,3 +92,4 @@
 - Any vs object
 - pgrep / pkill
 - memoryview
+- chattr -i
