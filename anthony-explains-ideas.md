@@ -93,3 +93,4 @@
 - pgrep / pkill
 - memoryview
 - chattr -i
+- yield from
