@@ -82,7 +82,6 @@
 - generic vs concrete parameters for apis
 - enums
 - filesystem basics
-- xfail vs skip vs pass vs fail vs xpass
 - super
 - UUOC
 - how to force mypy to think a key exists
