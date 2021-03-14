@@ -92,4 +92,3 @@
 - Any vs object
 - pgrep / pkill
 - memoryview
-- yield from
