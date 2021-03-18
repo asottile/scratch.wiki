@@ -92,3 +92,4 @@
 - pgrep / pkill
 - memoryview
 - os.replace
+- XDG
