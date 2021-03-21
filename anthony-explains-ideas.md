@@ -91,4 +91,3 @@
 - Any vs object
 - pgrep / pkill
 - memoryview
-- os.replace
