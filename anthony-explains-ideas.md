@@ -91,3 +91,4 @@
 - Any vs object
 - pgrep / pkill
 - memoryview
+- wrap another context manager with a class
