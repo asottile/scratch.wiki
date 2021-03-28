@@ -75,7 +75,6 @@
 - all about tuples
 - all about strings
 - xclip / pbcopy
-- rlwrap
 - find
 - python easter eggs (import this, barry_as_FLUFL)
 - generic vs concrete parameters for apis
