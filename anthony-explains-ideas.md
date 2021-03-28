@@ -3,7 +3,6 @@
 - simple python dockerfile
 - immutability
 - intro to yaml
-- curses mouse integration
 - asyncio
 - when to pin dependencies
 - python 0
