@@ -89,3 +89,6 @@
 - Any vs object
 - pgrep / pkill
 - memoryview
+- cut
+- uniq
+- sort
