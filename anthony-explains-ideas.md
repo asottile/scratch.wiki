@@ -84,7 +84,6 @@
 - UUOC
 - how to force mypy to think a key exists
 - GIL
-- submodules
 - redo GHA video with set-env changes
 - Any vs object
 - pgrep / pkill
