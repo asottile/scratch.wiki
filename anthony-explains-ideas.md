@@ -88,4 +88,3 @@
 - uniq
 - sort
 - raise ... from ...
-- mypyc
