@@ -89,6 +89,5 @@
 - cut
 - uniq
 - sort
-- `let r = /_/g; console.log(r.test('_')); console.log(r.test('_' ));`
 - raise ... from ...
 - mypyc
