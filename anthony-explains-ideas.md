@@ -83,7 +83,6 @@
 - how to force mypy to think a key exists
 - GIL
 - redo GHA video with set-env changes
-- pgrep / pkill
 - memoryview
 - cut
 - uniq
