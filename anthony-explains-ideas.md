@@ -88,3 +88,4 @@
 - uniq
 - sort
 - raise ... from ...
+- atomic directory deletion / replacement
