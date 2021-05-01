@@ -91,4 +91,3 @@
 - atomic directory deletion / replacement
 - docker system prune -f
 - security headers
-- update a repository that was forked
