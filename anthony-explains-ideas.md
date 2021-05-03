@@ -89,5 +89,4 @@
 - sort
 - raise ... from ...
 - atomic directory deletion / replacement
-- docker system prune -f
 - security headers
