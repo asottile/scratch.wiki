@@ -95,3 +95,4 @@
 - man page for `git status` and sub commands
 - comm
 - make faq wideo about aliases and such
+- stacktrace basics
