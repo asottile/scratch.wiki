@@ -93,3 +93,4 @@
 - grep block buffering `python3 -u t.py | \grep h | cat`
 - chmod +x for git on windows
 - man page for `git status` and sub commands
+- comm
