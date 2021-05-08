@@ -94,3 +94,4 @@
 - chmod +x for git on windows
 - man page for `git status` and sub commands
 - comm
+- make faq wideo about aliases and such
