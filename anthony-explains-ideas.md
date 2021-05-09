@@ -92,4 +92,3 @@
 - grep block buffering `python3 -u t.py | \grep h | cat`
 - man page for `git status` and sub commands
 - comm
-- make faq wideo about aliases and such
