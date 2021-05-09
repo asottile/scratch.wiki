@@ -89,5 +89,4 @@
 - sort
 - atomic directory deletion / replacement
 - security headers
-- grep block buffering `python3 -u t.py | \grep h | cat`
 - man page for `git status` and sub commands
