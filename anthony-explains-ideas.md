@@ -89,4 +89,3 @@
 - sort
 - atomic directory deletion / replacement
 - security headers
-- man page for `git status` and sub commands
