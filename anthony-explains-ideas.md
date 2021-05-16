@@ -87,6 +87,5 @@
 - cut
 - uniq
 - sort
-- atomic directory deletion / replacement
 - security headers
 - what's new in python 3.10
