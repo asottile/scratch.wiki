@@ -90,4 +90,3 @@
 - atomic directory deletion / replacement
 - security headers
 - what's new in python 3.10
-- what is a dead letter queue
