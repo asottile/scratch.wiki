@@ -88,4 +88,3 @@
 - uniq
 - sort
 - security headers
-- what's new in python 3.10
