@@ -88,3 +88,4 @@
 - uniq
 - sort
 - security headers
+- punycode
