@@ -89,3 +89,4 @@
 - sort
 - security headers
 - punycode
+- disallow_untyped_defs / incomplete def definitions
