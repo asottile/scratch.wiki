@@ -90,3 +90,4 @@
 - security headers
 - punycode
 - disallow_untyped_defs / incomplete def definitions
+- ways to get pip for deadsnakes
