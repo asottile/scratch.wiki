@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- simple python dockerfile
 - immutability
 - intro to yaml
 - asyncio
