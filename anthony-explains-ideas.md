@@ -26,7 +26,6 @@
 - try / except best practices
 - tips for live streaming code
 - pytest-cov vs coverage+pytest
-- faq: 2-key keyboard
 - intro to pytest
 - commandline basics
 - basics of makefiles
