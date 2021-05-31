@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- sticks of butter website
 - npm install pre-commit-py
 - gm script for branch rebase
 - better pprint again
@@ -16,6 +17,4 @@ Things I want to work on, in a rough prioritization order
 - update all my youtube descriptions
 - pytest test pollution plugin
 - pytest collection time profiling plugin
-- w3m support in gnome-terminal
-- [custom functions / importers tests for libsass](https://github.com/sass/libsass-python/pull/232#issuecomment-363266197)
 - OS migration-status (powered by all-repos)
