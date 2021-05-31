@@ -55,7 +55,6 @@
 - function store_const argparse pattern
 - monkeypatch
 - detecting and fixing test pollution
-- relative imports
 - module level getattr
 - local offline pypi
 - public / private keys
