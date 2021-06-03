@@ -84,3 +84,4 @@
 - sort
 - security headers
 - disallow_untyped_defs / incomplete def definitions
+- profile-compatible decorators
