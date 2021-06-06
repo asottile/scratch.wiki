@@ -87,3 +87,4 @@
 - profile-compatible decorators
 - dockerignore
 - event not found with bangs bash
+- doctests
