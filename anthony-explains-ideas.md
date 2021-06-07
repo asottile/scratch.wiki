@@ -86,4 +86,3 @@
 - disallow_untyped_defs / incomplete def definitions
 - profile-compatible decorators
 - dockerignore
-- event not found with bangs bash
