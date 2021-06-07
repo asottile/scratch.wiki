@@ -88,4 +88,3 @@
 - dockerignore
 - event not found with bangs bash
 - doctests
-- what is the `*` in `reveal_type` outputs?
