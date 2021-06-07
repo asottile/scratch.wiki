@@ -86,3 +86,4 @@
 - disallow_untyped_defs / incomplete def definitions
 - profile-compatible decorators
 - dockerignore
+- simple "free" static hosted page
