@@ -80,8 +80,6 @@
 - redo GHA video with set-env changes
 - memoryview
 - cut
-- uniq
-- sort
 - security headers
 - disallow_untyped_defs / incomplete def definitions
 - profile-compatible decorators
