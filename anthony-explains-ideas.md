@@ -88,7 +88,6 @@
 - dockerignore
 - simple "free" static hosted page
 - what is reload()
-- default zoom
 - PEP 612 decorator typing
 - why the py launcher
 - memory leak
