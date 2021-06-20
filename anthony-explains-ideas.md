@@ -81,7 +81,6 @@
 - memoryview
 - cut
 - security headers
-- disallow_untyped_defs / incomplete def definitions
 - profile-compatible decorators
 - simple "free" static hosted page
 - PEP 612 decorator typing
