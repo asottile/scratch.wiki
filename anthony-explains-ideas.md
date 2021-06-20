@@ -87,5 +87,4 @@
 - profile-compatible decorators
 - simple "free" static hosted page
 - PEP 612 decorator typing
-- why the py launcher
 - memory leak
