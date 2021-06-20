@@ -79,7 +79,6 @@
 - GIL
 - redo GHA video with set-env changes
 - memoryview
-- cut
 - security headers
 - profile-compatible decorators
 - simple "free" static hosted page
