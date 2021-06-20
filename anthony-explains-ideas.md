@@ -86,7 +86,6 @@
 - disallow_untyped_defs / incomplete def definitions
 - profile-compatible decorators
 - simple "free" static hosted page
-- what is reload()
 - PEP 612 decorator typing
 - why the py launcher
 - memory leak
