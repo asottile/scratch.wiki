@@ -85,3 +85,5 @@
 - PEP 612 decorator typing
 - memory leak
 - abc
+- generics
+- fussyfox
