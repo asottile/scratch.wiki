@@ -88,3 +88,4 @@
 - generics
 - fussyfox
 - pipe ampersand
+- required CI checks github
