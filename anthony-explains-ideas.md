@@ -90,3 +90,4 @@
 - pipe ampersand
 - required CI checks github
 - if / else syntax I use
+- docker "beside" docker
