@@ -92,4 +92,3 @@
 - docker "beside" docker
 - .env
 - difference between git merge master and git merge origin/master and git pull origin master
-- TYPE_CHECKING (cycles (link to wideo), version specific, hacks)
