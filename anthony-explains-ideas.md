@@ -88,7 +88,6 @@
 - generics
 - fussyfox
 - required CI checks github
-- if / else syntax I use
 - docker "beside" docker
 - .env
 - difference between git merge master and git merge origin/master and git pull origin master
