@@ -86,7 +86,6 @@
 - memory leak
 - abc
 - generics
-- fussyfox
 - required CI checks github
 - docker "beside" docker
 - .env
