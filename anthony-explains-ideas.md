@@ -69,7 +69,7 @@
 - all about lists
 - all about tuples
 - all about strings
-- python easter eggs (import this, barry_as_FLUFL)
+- python easter eggs (barry_as_FLUFL)
 - generic vs concrete parameters for apis
 - enums
 - filesystem basics
