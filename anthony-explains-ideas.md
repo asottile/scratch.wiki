@@ -88,3 +88,4 @@
 - generics
 - docker "beside" docker
 - .env
+- warnings
