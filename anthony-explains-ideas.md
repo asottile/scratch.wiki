@@ -86,5 +86,4 @@
 - memory leak
 - abc
 - generics
-- docker "beside" docker
 - .env
