@@ -89,3 +89,4 @@
 - .env
 - crontab
 - repr
+- manylinux
