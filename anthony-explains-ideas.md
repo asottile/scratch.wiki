@@ -91,3 +91,4 @@
 - repr
 - manylinux
 - tempfile module
+- pip install from git
