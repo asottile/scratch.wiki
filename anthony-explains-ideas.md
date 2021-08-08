@@ -91,5 +91,4 @@
 - repr
 - manylinux
 - tempfile module
-- pip install from git
 - deep vs shallow copy
