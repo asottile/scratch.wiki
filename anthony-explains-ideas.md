@@ -90,5 +90,4 @@
 - crontab
 - repr
 - manylinux
-- tempfile module
 - deep vs shallow copy
