@@ -89,5 +89,4 @@
 - .env
 - crontab
 - repr
-- manylinux
 - deep vs shallow copy
