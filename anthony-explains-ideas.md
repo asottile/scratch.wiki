@@ -90,3 +90,4 @@
 - crontab
 - repr
 - deep vs shallow copy
+- omni-executable
