@@ -75,7 +75,6 @@
 - filesystem basics
 - super
 - UUOC
-- how to force mypy to think a key exists
 - GIL
 - redo GHA video with set-env changes
 - memoryview
@@ -88,3 +87,4 @@
 - generics
 - .env
 - crontab
+- mypy plugin
