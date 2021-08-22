@@ -89,4 +89,3 @@
 - .env
 - crontab
 - deep vs shallow copy
-- omni-executable
