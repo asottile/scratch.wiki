@@ -88,3 +88,6 @@
 - .env
 - crontab
 - mypy plugin
+- who let you write this? `print(*["=" for _ in range(80)], sep="")`
+- who let you write this? `print(("....{}".format(...)))`
+- who let you write this? `True if foo == 'bar' else False`
