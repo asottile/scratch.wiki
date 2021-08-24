@@ -7,7 +7,6 @@ Things I want to work on, in a rough prioritization order
 - TypedDict from json blob generator
 - ML to recover passwords from stream audio
 - auto noqa formatter
-- un-follow bot
 - argparse mypy plugin
 - pytest test pollution plugin
 - pytest collection time profiling plugin
