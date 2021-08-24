@@ -9,7 +9,6 @@ Things I want to work on, in a rough prioritization order
 - auto noqa formatter
 - un-follow bot
 - argparse mypy plugin
-- update all my youtube descriptions
 - pytest test pollution plugin
 - pytest collection time profiling plugin
 - OS migration-status (powered by all-repos)
