@@ -94,3 +94,4 @@
 - who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
 - "idemopotent" (mkdir -p)
 - don't name modules "new"
+- sqlite
