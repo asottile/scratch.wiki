@@ -95,3 +95,4 @@
 - "idemopotent" (mkdir -p)
 - don't name modules "new"
 - sqlite
+- raise SystemExit
