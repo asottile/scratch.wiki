@@ -4,7 +4,6 @@
 - intro to yaml
 - asyncio
 - when to pin dependencies
-- python 0
 - why asottile dislikes pathlib
 - bashrc vs bash_profile
 - multi stage docker builds
