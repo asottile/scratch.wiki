@@ -96,7 +96,6 @@
 - "idemopotent" (mkdir -p)
 - don't name modules "new"
 - sqlite
-- raise SystemExit
 - interview tips: pick a programming language
 - interview tips: your "story"
 - interview tips: "find the bug" type problem
