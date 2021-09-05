@@ -92,7 +92,14 @@
 - who let you write this? `print(("....{}".format(...)))`
 - who let you write this? `True if foo == 'bar' else False`
 - who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
+- who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - "idemopotent" (mkdir -p)
 - don't name modules "new"
 - sqlite
 - raise SystemExit
+- interview tips: pick a programming language
+- interview tips: your "story"
+- interview tips: "find the bug" type problem
+- interview tips: "leetcode" type problem
+- interview tips: "behavioural" type problem
+- interview tips: "system design" type problem
