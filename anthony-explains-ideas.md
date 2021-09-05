@@ -93,7 +93,6 @@
 - who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
 - who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - sqlite
-- interview tips: pick a programming language
 - interview tips: your "story"
 - interview tips: "find the bug" type problem
 - interview tips: "leetcode" type problem
