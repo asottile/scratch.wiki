@@ -93,7 +93,6 @@
 - who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
 - who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - "idemopotent" (mkdir -p)
-- don't name modules "new"
 - sqlite
 - interview tips: pick a programming language
 - interview tips: your "story"
