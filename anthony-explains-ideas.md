@@ -36,7 +36,6 @@
 - lambda flask app in aws
 - git add -p
 - tuple syntax
-- faq: computer build
 - pytest.fixture
 - coverage and ignoring coverage
 - nyxiative: I want to see "how to make any keyboard more ergonomic" and you just break a cheapo Logitech keyboard over your knee, and start typing on the kinesis
