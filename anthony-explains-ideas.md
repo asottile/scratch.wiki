@@ -95,3 +95,4 @@
 - interview tips: "leetcode" type problem
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
+- "graceful shutdown" (SIGTERM, finally blocks)
