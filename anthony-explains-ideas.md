@@ -96,5 +96,4 @@
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
 - "graceful shutdown" (SIGTERM, finally blocks)
-- setuptools-golang
 - how to ask questions
