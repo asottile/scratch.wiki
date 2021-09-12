@@ -98,4 +98,3 @@
 - "graceful shutdown" (SIGTERM, finally blocks)
 - setuptools-golang
 - how to ask questions
-- https://github.com/asottile/scratch/wiki/Inspect-failed-docker-build
