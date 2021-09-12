@@ -96,4 +96,3 @@
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
 - "graceful shutdown" (SIGTERM, finally blocks)
-- how to ask questions
