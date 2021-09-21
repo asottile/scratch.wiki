@@ -98,3 +98,4 @@
 - write type hinting in tests
 - `__main__` module
 - argument prefix matching and argparse
+- rollback safe
