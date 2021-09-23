@@ -99,3 +99,4 @@
 - `__main__` module
 - argument prefix matching and argparse
 - rollback safe
+- wat: `id(float(1)) == id(float(2))`
