@@ -101,3 +101,4 @@
 - rollback safe
 - wat: `id(float(1)) == id(float(2))`
 - bash curly expansion
+- why run slow things first to optimize multiprocessing
