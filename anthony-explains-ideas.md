@@ -100,3 +100,4 @@
 - argument prefix matching and argparse
 - rollback safe
 - wat: `id(float(1)) == id(float(2))`
+- bash curly expansion
