@@ -97,7 +97,7 @@
 - interview tips: "system design" type problem
 - write type hinting in tests
 - `__main__` module
-- argument prefix matching and argparse
+- rollback safe
 - wat: `id(float(1)) == id(float(2))`
 - bash curly expansion
 - why run slow things first to optimize multiprocessing
