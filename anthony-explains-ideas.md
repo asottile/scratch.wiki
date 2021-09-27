@@ -99,3 +99,4 @@
 - rollback safe
 - bash curly expansion
 - why run slow things first to optimize multiprocessing
+- umask
