@@ -96,4 +96,4 @@
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
 - rollback safe
-- bash curly expansion
+- sorting basics in python
