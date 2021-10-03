@@ -95,7 +95,6 @@
 - interview tips: "leetcode" type problem
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
-- write type hinting in tests
 - rollback safe
 - bash curly expansion
 - why run slow things first to optimize multiprocessing
