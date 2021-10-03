@@ -97,4 +97,3 @@
 - interview tips: "system design" type problem
 - rollback safe
 - bash curly expansion
-- why run slow things first to optimize multiprocessing
