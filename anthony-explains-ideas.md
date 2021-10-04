@@ -97,3 +97,4 @@
 - interview tips: "system design" type problem
 - rollback safe
 - sorting basics in python
+- weakref
