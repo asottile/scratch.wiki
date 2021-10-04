@@ -100,3 +100,4 @@
 - weakref
 - git -C
 - git -c
+- github wiki cloning
