@@ -102,3 +102,4 @@
 - git -c
 - github wiki cloning
 - functools total_ordering
+- wheel
