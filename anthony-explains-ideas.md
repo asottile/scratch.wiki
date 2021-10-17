@@ -98,7 +98,6 @@
 - rollback safe
 - sorting basics in python
 - weakref
-- git -C
 - git -c
 - functools total_ordering
 - wheel
