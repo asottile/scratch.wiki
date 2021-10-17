@@ -100,7 +100,6 @@
 - weakref
 - git -C
 - git -c
-- github wiki cloning
 - functools total_ordering
 - wheel
 - alarm()
