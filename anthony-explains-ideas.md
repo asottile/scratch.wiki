@@ -101,4 +101,3 @@
 - git -c
 - functools total_ordering
 - wheel
-- alarm()
