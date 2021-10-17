@@ -99,5 +99,4 @@
 - sorting basics in python
 - weakref
 - git -c
-- functools total_ordering
 - wheel
