@@ -100,3 +100,4 @@
 - weakref
 - git -c
 - wheel
+- unicode variable names
