@@ -101,3 +101,4 @@
 - git -c
 - wheel
 - unicode variable names
+- how do cdns work
