@@ -103,3 +103,4 @@
 - unicode variable names
 - how do cdns work
 - shared object
+- makefile PHONY
