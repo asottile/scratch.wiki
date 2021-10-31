@@ -72,7 +72,6 @@
 - filesystem basics
 - super
 - UUOC
-- GIL
 - redo GHA video with set-env changes
 - memoryview
 - security headers
