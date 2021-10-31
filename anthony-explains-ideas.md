@@ -27,7 +27,6 @@
 - pytest-cov vs coverage+pytest
 - intro to pytest
 - commandline basics
-- basics of makefiles
 - regexes: back references
 - regexes: lookahead / lookbehind
 - faq: why don't you use zsh
@@ -101,4 +100,3 @@
 - wheel
 - how do cdns work
 - shared object
-- makefile PHONY
