@@ -98,3 +98,4 @@
 - how do cdns work
 - shared object
 - custom git commands
+- multiplying strings, lists, tuples
