@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- .github repo?
 - sticks of butter website
 - npm install pre-commit-py
 - gm script for branch rebase
