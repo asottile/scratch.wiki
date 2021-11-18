@@ -97,4 +97,3 @@
 - wheel
 - how do cdns work
 - shared object
-- custom git commands
