@@ -97,5 +97,4 @@
 - how do cdns work
 - shared object
 - NewType
-- `--version --version`
 - `python -i`
