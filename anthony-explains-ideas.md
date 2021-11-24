@@ -98,3 +98,4 @@
 - shared object
 - NewType
 - `--version --version`
+- `python -i`
