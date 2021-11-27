@@ -98,3 +98,4 @@
 - shared object
 - NewType
 - `python -i`
+- constraints vs requirements for pip
