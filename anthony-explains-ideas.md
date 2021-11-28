@@ -92,7 +92,6 @@
 - interview tips: "system design" type problem
 - rollback safe
 - git -c
-- wheel
 - how do cdns work
 - shared object
 - rpath
