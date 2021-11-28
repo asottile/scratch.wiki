@@ -91,7 +91,6 @@
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
 - rollback safe
-- git -c
 - how do cdns work
 - shared object
 - rpath
