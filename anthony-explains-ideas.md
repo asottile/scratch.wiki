@@ -91,7 +91,6 @@
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
 - rollback safe
-- weakref
 - git -c
 - wheel
 - how do cdns work
