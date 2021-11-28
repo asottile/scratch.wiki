@@ -95,3 +95,4 @@
 - how do cdns work
 - shared object
 - rpath
+- `git -c` but from environment vars `GIT_CONFIG_KEY_` ...
