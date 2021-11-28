@@ -95,6 +95,5 @@
 - wheel
 - how do cdns work
 - shared object
-- NewType
 - `python -i`
 - rpath
