@@ -96,4 +96,3 @@
 - rpath
 - `git -c` but from environment vars `GIT_CONFIG_KEY_` ...
 - for loops are just while loops
-- backgrounding and foregrounding
