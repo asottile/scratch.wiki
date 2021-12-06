@@ -94,4 +94,3 @@
 - how do cdns work
 - shared object
 - rpath
-- for loops are just while loops
