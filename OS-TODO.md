@@ -10,4 +10,3 @@ Things I want to work on, in a rough prioritization order
 - argparse mypy plugin
 - pytest test pollution plugin
 - pytest collection time profiling plugin
-- OS migration-status (powered by all-repos)
