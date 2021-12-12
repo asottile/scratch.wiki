@@ -94,5 +94,4 @@
 - how do cdns work
 - shared object
 - rpath
-- `__file__`
 - import all the modules
