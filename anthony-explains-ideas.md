@@ -94,3 +94,4 @@
 - how do cdns work
 - shared object
 - rpath
+- custom exception messages
