@@ -54,7 +54,6 @@
 - booleans are ints
 - subprocess module
 - descriptors
-- queue, heapq
 - hookwrappers
 - python path sadness
 - managing backported packages
