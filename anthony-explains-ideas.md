@@ -44,7 +44,6 @@
 - prefer tuples to lists
 - logging
 - dataclasses vs attrs
-- recursive types in mypy
 - read only properties with data hiding
 - function store_const argparse pattern
 - monkeypatch
