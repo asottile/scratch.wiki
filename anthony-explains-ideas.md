@@ -88,3 +88,4 @@
 - rpath
 - custom exception messages
 - giving others credit on github
+- gpg sign vs sign-off git commits
