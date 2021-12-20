@@ -87,3 +87,4 @@
 - shared object
 - rpath
 - custom exception messages
+- giving others credit on github
