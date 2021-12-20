@@ -12,10 +12,8 @@
 - generator coroutines
 - merge conflicts
 - pickle OMG
-- getopt in C / C++
 - introduction to pre-commit
 - upgrading python versions
-- oauth2 explanation
 - faq: job history
 - faq: education background
 - `__init__.py`, (420, `__all__`, `*` imports, etc.)
@@ -37,7 +35,6 @@
 - pytest.fixture
 - coverage and ignoring coverage
 - nyxiative: I want to see "how to make any keyboard more ergonomic" and you just break a cheapo Logitech keyboard over your knee, and start typing on the kinesis
-- wat: Permission Denied as root
 - merge conflict resolution
 - typing a custom mutable sequence
 - prefer tuples to lists
@@ -54,7 +51,6 @@
 - booleans are ints
 - subprocess module
 - descriptors
-- hookwrappers
 - python path sadness
 - managing backported packages
 - all about sets
@@ -67,7 +63,6 @@
 - super
 - UUOC
 - redo GHA video with set-env changes
-- memoryview
 - security headers
 - profile-compatible decorators
 - simple "free" static hosted page
