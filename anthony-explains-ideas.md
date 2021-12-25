@@ -90,3 +90,4 @@
 - giving others credit on github
 - gpg sign vs sign-off git commits
 - max memory usage of process
+- z3
