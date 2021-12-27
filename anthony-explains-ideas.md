@@ -89,3 +89,4 @@
 - gpg sign vs sign-off git commits
 - max memory usage of process
 - z3
+- inlining
