@@ -66,7 +66,6 @@
 - security headers
 - profile-compatible decorators
 - simple "free" static hosted page
-- PEP 612 decorator typing
 - memory leak
 - abc
 - generics
