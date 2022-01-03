@@ -90,4 +90,3 @@
 - z3
 - inlining
 - reproducible virtualenv
-- what is an open redirect vulnerability?
