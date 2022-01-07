@@ -91,3 +91,4 @@
 - inlining
 - reproducible virtualenv
 - 0-arg raise
+- lru_cache on `self` bad
