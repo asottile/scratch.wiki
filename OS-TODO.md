@@ -1,7 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- `--fail-under` isn't needed
-- `coverage erase` isn't needed
 - sticks of butter website
 - npm install pre-commit-py
 - gm script for branch rebase
