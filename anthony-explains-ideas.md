@@ -90,6 +90,5 @@
 - z3
 - inlining
 - reproducible virtualenv
-- 0-arg raise
 - lru_cache on `self` bad
 - `git commit -C` and `ORIG_HEAD`
