@@ -90,4 +90,3 @@
 - z3
 - inlining
 - reproducible virtualenv
-- `git commit -C` and `ORIG_HEAD`
