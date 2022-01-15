@@ -1,7 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
 - drop py36
-- drop symbols builds from deadsnakes
 - sticks of butter website
 - npm install pre-commit-py
 - gm script for branch rebase
