@@ -94,4 +94,4 @@
 - the `timeout` command
 - a simple tokenize-rt code formatter (for example, adding `-> None`)
 - gitattributes mark as binary
-- from imports aren't better for memory usage
+- [from imports aren't faster or better for memory usage](https://www.youtube.com/watch?v=ky-24RvI57s&t=1265s)
