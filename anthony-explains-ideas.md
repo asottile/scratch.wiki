@@ -91,6 +91,5 @@
 - z3
 - inlining
 - reproducible virtualenv
-- the `timeout` command
 - a simple tokenize-rt code formatter (for example, adding `-> None`)
 - [from imports aren't faster or better for memory usage](https://www.youtube.com/watch?v=ky-24RvI57s&t=1265s)
