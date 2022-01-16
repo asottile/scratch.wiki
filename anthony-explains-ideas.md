@@ -93,5 +93,4 @@
 - reproducible virtualenv
 - the `timeout` command
 - a simple tokenize-rt code formatter (for example, adding `-> None`)
-- exit(256) bug
 - gitattributes mark as binary
