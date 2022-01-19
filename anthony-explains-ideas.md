@@ -77,7 +77,8 @@
 - who let you write this? `True if foo == 'bar' else False`
 - who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
 - who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
-- who let you write this: `x: float = False`
+- who let you write this? `x: float = False`
+- who let you write this? `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
 - sqlite
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
