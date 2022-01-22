@@ -95,3 +95,4 @@
 - [from imports aren't faster or better for memory usage](https://www.youtube.com/watch?v=ky-24RvI57s&t=1265s)
 - cd $PWD
 - use longopts in scripts
+- what is a terminal emulator vs shell
