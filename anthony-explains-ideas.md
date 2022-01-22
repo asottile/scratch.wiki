@@ -96,3 +96,4 @@
 - cd $PWD
 - use longopts in scripts
 - what is a terminal emulator vs shell
+- python zip import
