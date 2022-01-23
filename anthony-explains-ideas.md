@@ -7,7 +7,6 @@
 - why asottile dislikes pathlib
 - bashrc vs bash_profile
 - multi stage docker builds
-- project setup
 - portable python applications
 - generator coroutines
 - merge conflicts
