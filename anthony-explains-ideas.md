@@ -78,6 +78,7 @@
 - who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - who let you write this? `x: float = False`
 - who let you write this? `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
+- who let you write this? `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
 - sqlite
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
