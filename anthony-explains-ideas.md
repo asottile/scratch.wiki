@@ -87,7 +87,6 @@
 - custom exception messages
 - gpg sign vs sign-off git commits
 - z3
-- inlining
 - reproducible virtualenv
 - use longopts in scripts
 - what is a terminal emulator vs shell
