@@ -12,7 +12,6 @@
 - merge conflicts
 - pickle OMG
 - introduction to pre-commit
-- upgrading python versions
 - faq: job history
 - faq: education background
 - `__init__.py`, (420, `__all__`, `*` imports, etc.)
