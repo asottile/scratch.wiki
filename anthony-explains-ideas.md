@@ -91,4 +91,4 @@
 - use longopts in scripts
 - what is a terminal emulator vs shell
 - levels.fyi / etc.
-- fully explain pokemon switch thing
+- modify a list while looping
