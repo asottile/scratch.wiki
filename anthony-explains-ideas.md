@@ -93,3 +93,4 @@
 - levels.fyi / etc.
 - modify a list while looping
 - split command
+- finding test pollution
