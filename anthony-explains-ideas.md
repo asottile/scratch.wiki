@@ -92,3 +92,4 @@
 - what is a terminal emulator vs shell
 - levels.fyi / etc.
 - modify a list while looping
+- split command
