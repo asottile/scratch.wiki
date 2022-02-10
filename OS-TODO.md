@@ -1,6 +1,8 @@
 Things I want to work on, in a rough prioritization order
 
 - sticks of butter website
+- docker rebase
+- vs code on-save plugin
 - npm install pre-commit-py
 - gm script for branch rebase
 - better pprint again
