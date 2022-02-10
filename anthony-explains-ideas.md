@@ -94,3 +94,4 @@
 - modify a list while looping
 - split command
 - finding test pollution
+- make a wordle clone
