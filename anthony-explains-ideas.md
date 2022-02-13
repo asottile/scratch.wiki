@@ -92,5 +92,4 @@
 - what is a terminal emulator vs shell
 - levels.fyi / etc.
 - split command
-- finding test pollution
 - make a wordle clone
