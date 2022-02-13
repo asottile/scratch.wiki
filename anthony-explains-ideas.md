@@ -40,7 +40,6 @@
 - read only properties with data hiding
 - function store_const argparse pattern
 - monkeypatch
-- detecting and fixing test pollution
 - module level getattr
 - local offline pypi
 - public / private keys
@@ -92,7 +91,6 @@
 - use longopts in scripts
 - what is a terminal emulator vs shell
 - levels.fyi / etc.
-- modify a list while looping
 - split command
 - finding test pollution
 - make a wordle clone
