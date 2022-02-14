@@ -93,3 +93,4 @@
 - levels.fyi / etc.
 - split command
 - make a wordle clone
+- the shred command
