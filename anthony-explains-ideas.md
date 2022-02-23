@@ -94,4 +94,3 @@
 - make a wordle clone
 - the shred command
 - OSS tips: only change one thing
-- why does `cd --` go to the homedir
