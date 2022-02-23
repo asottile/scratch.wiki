@@ -47,7 +47,6 @@
 - booleans are ints
 - subprocess module
 - descriptors
-- python path sadness
 - managing backported packages
 - all about sets
 - all about lists
