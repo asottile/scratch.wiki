@@ -91,7 +91,6 @@
 - use longopts in scripts
 - what is a terminal emulator vs shell
 - levels.fyi / etc.
-- split command
 - make a wordle clone
 - the shred command
 - OSS tips: only change one thing
