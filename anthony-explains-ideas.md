@@ -94,3 +94,4 @@
 - OSS tips: only change one thing
 - unicodedata.name
 - gdb python backtrace
+- python -S
