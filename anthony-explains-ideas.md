@@ -95,3 +95,4 @@
 - unicodedata.name
 - gdb python backtrace
 - python -S
+- no code in `__init__.py`!
