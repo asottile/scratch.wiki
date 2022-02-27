@@ -92,6 +92,5 @@
 - levels.fyi / etc.
 - make a wordle clone
 - OSS tips: only change one thing
-- gdb python backtrace
 - python -S
 - no code in `__init__.py`!
