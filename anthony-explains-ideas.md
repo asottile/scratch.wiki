@@ -90,6 +90,5 @@
 - use longopts in scripts
 - what is a terminal emulator vs shell
 - levels.fyi / etc.
-- make a wordle clone
 - OSS tips: only change one thing
 - no code in `__init__.py`!
