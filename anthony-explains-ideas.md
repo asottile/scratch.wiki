@@ -81,7 +81,6 @@
 - interview tips: "system design" type problem
 - rollback safe
 - how do cdns work
-- rpath
 - custom exception messages
 - gpg sign vs sign-off git commits
 - z3
