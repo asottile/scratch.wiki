@@ -1,6 +1,5 @@
 (arbitrarily ordered, don't worry!)
 
-- immutability
 - intro to yaml
 - asyncio
 - when to pin dependencies
