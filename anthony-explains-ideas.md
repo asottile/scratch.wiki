@@ -91,3 +91,4 @@
 - no code in `__init__.py`!
 - protips
 - name mangling
+- why <1.999
