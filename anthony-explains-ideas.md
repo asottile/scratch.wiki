@@ -90,4 +90,3 @@
 - OSS tips: only change one thing
 - no code in `__init__.py`!
 - name mangling
-- self type PEP 673
