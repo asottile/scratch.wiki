@@ -91,6 +91,5 @@
 - no code in `__init__.py`!
 - protips
 - name mangling
-- why <1.999
 - how to put images in READMEs
 - self type PEP 673
