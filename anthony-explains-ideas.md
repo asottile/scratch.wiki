@@ -91,3 +91,4 @@
 - no code in `__init__.py`!
 - name mangling
 - don't need .git
+- weighted choice random thing
