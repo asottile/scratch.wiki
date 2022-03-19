@@ -94,3 +94,5 @@
 - weighted choice random thing
 - comprehensions are leaky again
 - how to mock open
+- dvd curses
+- how I sped up virtualenv
