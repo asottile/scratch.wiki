@@ -90,7 +90,6 @@
 - OSS tips: only change one thing
 - no code in `__init__.py`!
 - name mangling
-- don't need .git
 - weighted choice random thing
 - comprehensions are leaky again
 - how to mock open
