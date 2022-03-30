@@ -92,3 +92,5 @@
 - weighted choice random thing
 - comprehensions are leaky again
 - how to mock open
+- small integers cache
+- string interning
