@@ -94,3 +94,4 @@
 - how to mock open
 - small integers cache
 - string interning
+- how is a vector O(1)
