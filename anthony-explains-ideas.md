@@ -96,3 +96,4 @@
 - string interning
 - how is a vector O(1)
 - why doesn't assigning `__repr__` work ?
+- prefork / `gc.freeze()`
