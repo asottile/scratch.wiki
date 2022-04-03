@@ -83,7 +83,6 @@
 - how do cdns work
 - custom exception messages
 - gpg sign vs sign-off git commits
-- z3
 - reproducible virtualenv
 - use longopts in scripts
 - what is a terminal emulator vs shell
@@ -95,5 +94,4 @@
 - small integers cache
 - string interning
 - how is a vector O(1)
-- why doesn't assigning `__repr__` work ?
 - prefork / `gc.freeze()`
