@@ -97,3 +97,4 @@
 - prefork / `gc.freeze()`
 - sqlite fizzbuzz
 - quoting quotes in bash
+- TypeVarTuple
