@@ -98,3 +98,4 @@
 - sqlite fizzbuzz
 - quoting quotes in bash
 - TypeVarTuple
+- how I balance remote work
