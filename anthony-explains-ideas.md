@@ -97,4 +97,3 @@
 - prefork / `gc.freeze()`
 - quoting quotes in bash
 - TypeVarTuple
-- how I balance remote work
