@@ -95,5 +95,4 @@
 - string interning
 - how is a vector O(1)
 - prefork / `gc.freeze()`
-- quoting quotes in bash
 - TypeVarTuple
