@@ -96,3 +96,4 @@
 - how is a vector O(1)
 - prefork / `gc.freeze()`
 - TypeVarTuple
+- how I made pip startup 25% faster
