@@ -95,7 +95,6 @@
 - string interning
 - how is a vector O(1)
 - prefork / `gc.freeze()`
-- sqlite fizzbuzz
 - quoting quotes in bash
 - TypeVarTuple
 - how I balance remote work
