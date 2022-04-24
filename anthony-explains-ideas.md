@@ -46,7 +46,6 @@
 - booleans are ints
 - subprocess module
 - descriptors
-- managing backported packages
 - all about sets
 - all about lists
 - all about tuples
