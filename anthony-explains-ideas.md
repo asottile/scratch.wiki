@@ -94,3 +94,4 @@
 - how is a vector O(1)
 - prefork / `gc.freeze()`
 - TypeVarTuple
+- auditing callsites with an ast visitor: https://github.com/getsentry/sentry/pull/33912
