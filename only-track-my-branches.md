@@ -19,7 +19,7 @@ $ git branch -r
   origin/main
 ```
 
-if you ever need to fetch someone else's branch you can do manually:
+if you ever need to fetch someone else's branch you can do so manually:
 
 ```bash
 git fetch origin BRANCH_NAME_HERE
