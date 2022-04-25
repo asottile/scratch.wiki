@@ -88,7 +88,6 @@
 - OSS tips: only change one thing
 - no code in `__init__.py`!
 - weighted choice random thing
-- comprehensions are leaky again
 - how to mock open
 - small integers cache
 - string interning
