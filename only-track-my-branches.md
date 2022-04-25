@@ -18,3 +18,10 @@ $ git branch -r
   origin/asottile-test-plz-ignore
   origin/main
 ```
+
+if you ever need to fetch someone else's branch you can do manually:
+
+```bash
+git fetch origin BRANCH_NAME_HERE
+git checkout FETCH_HEAD -b BRANCH_NAME_HERE
+```
