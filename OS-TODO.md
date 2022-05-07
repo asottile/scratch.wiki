@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- ARCHFLAGS macos azure-pipelines wheel build
 - purge logging from pre-commit
 - sticks of butter website
 - docker rebase
