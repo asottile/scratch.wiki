@@ -22,8 +22,6 @@
 - intro to pytest
 - commandline basics
 - regexes: back references
-- regexes: lookahead / lookbehind
-- faq: why don't you use zsh
 - sql basics
 - introduction to flask
 - lambda flask app in aws
