@@ -95,5 +95,4 @@
 - prefork / `gc.freeze()`
 - TypeVarTuple
 - auditing callsites with an ast visitor: https://github.com/getsentry/sentry/pull/33912
-- only track my branches: https://github.com/asottile/scratch/wiki/only-track-my-branches
 - what's new in python 3.11
