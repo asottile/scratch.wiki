@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- astpretty typed-ast?
 - static page where you click the merge button just to feel good
 - ARCHFLAGS macos azure-pipelines wheel build
 - purge logging from pre-commit
