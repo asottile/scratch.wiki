@@ -90,5 +90,4 @@
 - string interning
 - how is a vector O(1)
 - prefork / `gc.freeze()`
-- TypeVarTuple
 - what's new in python 3.11
