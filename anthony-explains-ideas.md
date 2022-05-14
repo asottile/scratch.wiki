@@ -59,7 +59,6 @@
 - simple "free" static hosted page
 - memory leak
 - abc
-- generics
 - .env
 - crontab
 - mypy plugin
