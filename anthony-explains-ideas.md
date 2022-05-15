@@ -91,3 +91,4 @@
 - how is a vector O(1)
 - prefork / `gc.freeze()`
 - what's new in python 3.11
+- TypeGuard
