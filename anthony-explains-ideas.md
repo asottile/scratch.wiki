@@ -92,3 +92,4 @@
 - prefork / `gc.freeze()`
 - what's new in python 3.11
 - TypeGuard
+- type variance (c# in/out + generics)
