@@ -1,3 +1,5 @@
+[also in video form!](https://youtu.be/hgCVIa5qQhM)
+
 `python path/to/file.py` puts `path/to` on the beginning of the `PYTHONPATH` (`sys.path`)
 
 this has some somewhat odd consequences:
