@@ -93,5 +93,4 @@
 - TypeGuard
 - type variance (c# in/out + generics)
 - all config formats suck
-- git memory leak in cargo
 - oops I let me chat control my theme
