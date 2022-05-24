@@ -93,3 +93,4 @@
 - TypeGuard
 - type variance (c# in/out + generics)
 - all config formats suck
+- why I have a separate github account
