@@ -71,6 +71,7 @@
 - who let you write this? `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
 - who let you write this? `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
 - who let you write this? `f'<img {src=} {alt=}>'`
+- who: `command-that-can-fail | true`
 - sqlite
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
