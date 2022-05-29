@@ -28,7 +28,6 @@
 - tuple syntax
 - pytest.fixture
 - coverage and ignoring coverage
-- merge conflict resolution
 - typing a custom mutable sequence
 - prefer tuples to lists
 - logging
