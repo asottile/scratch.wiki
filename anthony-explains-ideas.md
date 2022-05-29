@@ -15,7 +15,6 @@
 - faq: education background
 - `__init__.py`, (`__all__`, `*` imports, etc.)
 - "imports are side-effects" and `from x.y import z; z` vs `from x import y; y.z` and how that affects mocking
-- important data structures for interviews
 - mocking with pytest
 - tips for live streaming code
 - pytest-cov vs coverage+pytest
