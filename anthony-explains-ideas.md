@@ -8,7 +8,6 @@
 - multi stage docker builds
 - portable python applications
 - generator coroutines
-- merge conflicts
 - pickle OMG
 - introduction to pre-commit
 - faq: job history
