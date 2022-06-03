@@ -93,3 +93,4 @@
 - narrow / wide python
 - cd is not a command
 - checkout --orphan
+- what is gbp
