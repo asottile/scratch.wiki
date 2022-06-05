@@ -94,4 +94,3 @@
 - cd is not a command
 - checkout --orphan
 - what is gbp
-- are my tests actually running?
