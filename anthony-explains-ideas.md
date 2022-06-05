@@ -91,4 +91,3 @@
 - type variance (c# in/out + generics)
 - all config formats suck
 - cd is not a command
-- what is gbp
