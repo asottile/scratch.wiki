@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- remove `name` in github actions where it's not needed
 - make deadsnakes patches less likely to conflict
 - rebase squash github app?
 - static page where you click the merge button just to feel good
