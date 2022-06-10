@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- deadsnakes 3.10.5
 - pyc require py mode
 - remove `name` in github actions where it's not needed
 - make deadsnakes patches less likely to conflict
