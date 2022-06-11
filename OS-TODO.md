@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- pyc require py mode
 - make deadsnakes patches less likely to conflict
 - rebase squash github app?
 - gm script for branch rebase
