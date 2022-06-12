@@ -90,4 +90,3 @@
 - prefork / `gc.freeze()`
 - type variance (c# in/out + generics)
 - all config formats suck
-- docker `--cache-from`
