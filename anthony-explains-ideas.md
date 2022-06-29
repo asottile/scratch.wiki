@@ -93,3 +93,4 @@
 - mach-o relocatable
 - regex replace callback python
 - js length wat
+- TestCase.assertRaises shenanigans
