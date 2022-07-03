@@ -94,3 +94,4 @@
 - regex replace callback python
 - js length wat
 - TestCase.assertRaises shenanigans
+- sampling vs tracing profilers
