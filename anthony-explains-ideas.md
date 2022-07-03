@@ -92,5 +92,4 @@
 - all config formats suck
 - mach-o relocatable
 - regex replace callback python
-- js length wat
 - sampling vs tracing profilers
