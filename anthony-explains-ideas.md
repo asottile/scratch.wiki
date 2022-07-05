@@ -93,3 +93,4 @@
 - mach-o relocatable
 - regex replace callback python
 - sampling vs tracing profilers
+- `set -euo pipefail` not good enough for `echo "$(...)"`
