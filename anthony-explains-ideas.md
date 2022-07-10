@@ -19,7 +19,6 @@
 - pytest-cov vs coverage+pytest
 - intro to pytest
 - commandline basics
-- regexes: back references
 - sql basics
 - introduction to flask
 - lambda flask app in aws
