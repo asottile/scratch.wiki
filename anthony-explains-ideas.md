@@ -92,4 +92,3 @@
 - mach-o relocatable
 - sampling vs tracing profilers
 - `==` isn't enough for pypi
-- atomicwrites
