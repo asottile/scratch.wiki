@@ -94,3 +94,4 @@
 - regex replace callback python
 - sampling vs tracing profilers
 - `set -euo pipefail` not good enough for `echo "$(...)"`
+- `==` isn't enough for pypi
