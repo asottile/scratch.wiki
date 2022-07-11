@@ -91,3 +91,4 @@
 - all config formats suck
 - mach-o relocatable
 - sampling vs tracing profilers
+- extra-index-url bad
