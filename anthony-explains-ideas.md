@@ -94,3 +94,4 @@
 - extra-index-url bad
 - what version was this released in? (Feature in zope.interface setup.py for example)
 - scooping creds from GHA https://github.com/getsentry/action-release/pull/93
+- diffgram
