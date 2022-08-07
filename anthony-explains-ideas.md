@@ -95,5 +95,4 @@
 - why do I still use azure pipelines over github actions ?
 - conditional context managers
 - what is short circuit evaluation?
-- github by-id apis
 - preventing shell injection in github actions with environment variables
