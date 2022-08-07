@@ -93,6 +93,5 @@
 - sampling vs tracing profilers
 - extra-index-url bad
 - why do I still use azure pipelines over github actions ?
-- conditional context managers
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
