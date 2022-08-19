@@ -92,6 +92,5 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
-- why is `-1**0` -1 ?
 - why can't I use a `MagicMock` as a signal handler?
 - functools.wraps for a class -- https://stackoverflow.com/a/65470430/812183
