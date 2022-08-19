@@ -93,6 +93,5 @@
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
 - why is `-1**0` -1 ?
-- how do module globals stay alive in python ?
 - why can't I use a `MagicMock` as a signal handler?
 - functools.wraps for a class -- https://stackoverflow.com/a/65470430/812183
