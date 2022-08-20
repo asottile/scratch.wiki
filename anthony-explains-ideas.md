@@ -93,3 +93,4 @@
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
 - functools.wraps for a class -- https://stackoverflow.com/a/65470430/812183
+- urlparse vs urlsplit
