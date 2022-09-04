@@ -92,8 +92,7 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
-- functools.wraps for a class -- https://stackoverflow.com/a/65470430/812183
+- docker multi architecture images
 - docker registry api
 - why macos version 10.16 ??? https://stackoverflow.com/q/65290242/812183
 - packaging hax: how does urllib[secure] deprecation work
-- docker multi architecture images
