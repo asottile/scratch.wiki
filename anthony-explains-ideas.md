@@ -94,4 +94,3 @@
 - preventing shell injection in github actions with environment variables
 - docker multi architecture images
 - docker registry api
-- why macos version 10.16 ??? https://stackoverflow.com/q/65290242/812183
