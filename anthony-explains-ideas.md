@@ -92,4 +92,3 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
-- docker registry api
