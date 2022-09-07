@@ -92,3 +92,4 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - preventing shell injection in github actions with environment variables
+- how not to do a deprecation https://github.com/python-poetry/poetry/pull/6297
