@@ -94,3 +94,4 @@
 - preventing shell injection in github actions with environment variables
 - how not to do a deprecation https://github.com/python-poetry/poetry/pull/6297
 - short: `git merge --ours` comrade
+- don't take screenshots of text
