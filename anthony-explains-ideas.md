@@ -92,4 +92,3 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - short: `git merge --ours` comrade
-- don't take screenshots of text
