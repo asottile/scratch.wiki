@@ -25,7 +25,6 @@
 - git add -p
 - tuple syntax
 - pytest.fixture
-- coverage and ignoring coverage
 - typing a custom mutable sequence
 - prefer tuples to lists
 - logging
@@ -92,3 +91,4 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - short: `git merge --ours` comrade
+- coverage and ignoring coverage
