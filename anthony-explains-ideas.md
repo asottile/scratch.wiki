@@ -89,5 +89,4 @@
 - all config formats suck
 - sampling vs tracing profilers
 - extra-index-url bad
-- what is short circuit evaluation?
 - short: `git merge --ours` comrade
