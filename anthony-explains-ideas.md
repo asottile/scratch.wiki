@@ -91,4 +91,3 @@
 - extra-index-url bad
 - what is short circuit evaluation?
 - short: `git merge --ours` comrade
-- coverage and ignoring coverage
