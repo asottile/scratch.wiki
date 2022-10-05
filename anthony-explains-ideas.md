@@ -93,3 +93,4 @@
 - warnings.warn defaults suck
 - short: actual day in the life of a remote employee
 - source containing null bytes
+- xor swap
