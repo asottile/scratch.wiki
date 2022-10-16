@@ -90,7 +90,6 @@
 - sampling vs tracing profilers
 - extra-index-url bad
 - short: `git merge --ours` comrade
-- warnings.warn defaults suck
 - short: actual day in the life of a remote employee
 - xor swap
 - short: pypi pronounciation
