@@ -93,5 +93,4 @@
 - warnings.warn defaults suck
 - short: actual day in the life of a remote employee
 - xor swap
-- automatic email for github -- `46257533+m-rsha@users.noreply.github.com`
 - short: pypi pronounciation
