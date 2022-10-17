@@ -93,3 +93,4 @@
 - short: actual day in the life of a remote employee
 - xor swap
 - short: pypi pronounciation
+- per-platform dependencies in python
