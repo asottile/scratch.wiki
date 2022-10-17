@@ -94,3 +94,4 @@
 - short: pypi pronounciation
 - per-platform dependencies in python
 - short: `git add .` => `git add -u`
+- draft PRs
