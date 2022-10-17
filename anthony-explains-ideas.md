@@ -24,7 +24,6 @@
 - lambda flask app in aws
 - git add -p
 - tuple syntax
-- pytest.fixture
 - typing a custom mutable sequence
 - prefer tuples to lists
 - logging
