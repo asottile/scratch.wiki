@@ -12,7 +12,7 @@ for example [this PR](https://github.com/asottile/reorder_python_imports/pull/30
 
 ### regenerate pyupgrade symbols
 
-...
+for example [this PR](https://github.com/asottile/pyupgrade/pull/741)
 
 ### replace backports where necessary
 
