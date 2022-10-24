@@ -8,6 +8,10 @@ for example [this PR](https://github.com/asottile/flake8-typing-imports/pull/22)
 
 ### regenerate reorder-python-imports symbols
 
+for example [this PR](https://github.com/asottile/reorder_python_imports/pull/309)
+
+### regenerate pyupgrade symbols
+
 ...
 
 ### replace backports where necessary
