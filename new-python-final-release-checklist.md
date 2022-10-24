@@ -6,6 +6,10 @@ for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/22)
 
 for example [this PR](https://github.com/asottile/flake8-typing-imports/pull/22)
 
+### regenerate reorder-python-imports symbols
+
+...
+
 ### replace backports where necessary
 
 for example, importlib-metadata in python3.8
