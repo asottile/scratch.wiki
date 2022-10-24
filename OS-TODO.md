@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- super chats twitch bot integration
 - python profile but separate imports
 - make deadsnakes patches less likely to conflict
 - rebase squash github app?
