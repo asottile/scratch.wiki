@@ -21,3 +21,7 @@ for example, importlib-metadata in python3.8
 ### update azure pipeline templates
 
 for example [this PR](https://github.com/asottile/azure-pipeline-templates/pull/35)
+
+### update pre-commit.ci pythons
+
+...
