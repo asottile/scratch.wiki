@@ -96,3 +96,4 @@
 - short: `git add .` => `git add -u`
 - draft PRs
 - audit hooks
+- first thing to check before issue
