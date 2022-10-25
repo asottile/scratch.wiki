@@ -24,4 +24,6 @@ for example [this PR](https://github.com/asottile/azure-pipeline-templates/pull/
 
 ### update pre-commit.ci pythons
 
-...
+for example [this PR](https://github.com/pre-commit-ci/runner-image/pull/157)
+
+and then 3 months later, update the default version to that
