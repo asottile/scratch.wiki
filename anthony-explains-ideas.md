@@ -93,4 +93,3 @@
 - short: pypi pronounciation
 - short: `git add .` => `git add -u`
 - audit hooks
-- first thing to check before issue
