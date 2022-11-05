@@ -93,3 +93,4 @@
 - short: pypi pronounciation
 - short: `git add .` => `git add -u`
 - audit hooks
+- git blob store
