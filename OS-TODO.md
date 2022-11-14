@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- modules as protocols!
 - gha cron -> aws
 - manylinux-max
 - contextlib-chdir
