@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- gha cron -> aws
 - manylinux-max
 - contextlib-chdir
 - flake8-typing-imports -- figure out how to make not so beeg
