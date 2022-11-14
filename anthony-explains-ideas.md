@@ -21,7 +21,6 @@
 - sql basics
 - introduction to flask
 - lambda flask app in aws
-- git add -p
 - tuple syntax
 - typing a custom mutable sequence
 - prefer tuples to lists
