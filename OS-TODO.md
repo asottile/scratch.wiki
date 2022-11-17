@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- no implicit optionals is now the default in mypy
 - modules as protocols!
 - gha cron -> aws
 - manylinux-max
