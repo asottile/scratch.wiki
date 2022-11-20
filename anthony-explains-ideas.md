@@ -83,7 +83,6 @@
 - type variance (c# in/out + generics)
 - all config formats suck
 - sampling vs tracing profilers
-- extra-index-url bad
 - short: `git merge --ours` comrade
 - short: actual day in the life of a remote employee
 - short: pypi pronounciation
