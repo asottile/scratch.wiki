@@ -87,7 +87,8 @@
 - extra-index-url bad
 - short: `git merge --ours` comrade
 - short: actual day in the life of a remote employee
-- xor swap
 - short: pypi pronounciation
 - short: `git add .` => `git add -u`
+- short: quit vim on every major OS (kill %1, delete system32, something for macos)
+- xor swap
 - merge driver
