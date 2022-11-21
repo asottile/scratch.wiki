@@ -2,6 +2,7 @@ Things I want to work on, in a rough prioritization order
 
 - make pre-commit.ci ready for pre-commit 2.21
 - fix pre-commit's coverage build
+- release new pre-commit-hooks 
 - release flake8
 - set up awcWideoBot in oracle cloud
 - modules as protocols!
