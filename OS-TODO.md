@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- set up awcWideoBot in oracle cloud
 - modules as protocols!
 - gha cron -> aws
 - manylinux-max
