@@ -3,7 +3,6 @@ Things I want to work on, in a rough prioritization order
 - requirements-tools rewrite with `--dry-run`
 - make pre-commit.ci ready for pre-commit 2.21
 - fix pre-commit's coverage build
-- release new pre-commit-hooks
 - set up awcWideoBot in oracle cloud
 - modules as protocols!
 - gha cron -> aws
