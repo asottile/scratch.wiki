@@ -5,7 +5,6 @@
 - when to pin dependencies
 - why asottile dislikes pathlib
 - bashrc vs bash_profile
-- multi stage docker builds
 - portable python applications
 - generator coroutines
 - pickle OMG
