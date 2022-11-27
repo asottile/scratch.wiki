@@ -1,5 +1,8 @@
 Things I want to work on, in a rough prioritization order
 
+- tera raid bot
+- dynamax adventures bot
+- pyflakes / pycodestyle regression checker
 - requirements-tools rewrite with `--dry-run`
 - make pre-commit.ci ready for pre-commit 2.21
 - fix pre-commit's coverage build
