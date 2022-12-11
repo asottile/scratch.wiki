@@ -28,7 +28,6 @@
 - read only properties with data hiding
 - function store_const argparse pattern
 - monkeypatch
-- module level getattr
 - local offline pypi
 - public / private keys
 - tail recursion
