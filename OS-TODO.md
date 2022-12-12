@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- commit via api in pre-commit ci
 - dynamax adventures bot
 - pyflakes / pycodestyle regression checker
 - requirements-tools rewrite with `--dry-run`
