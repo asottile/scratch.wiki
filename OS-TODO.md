@@ -1,6 +1,5 @@
 Things I want to work on, in a rough prioritization order
 
-- https://github.blog/changelog/2022-12-14-github-actions-sharing-actions-and-reusable-workflows-from-private-repositories-is-now-ga/
 - commit via api in pre-commit ci
 - dynamax adventures bot
 - pyflakes / pycodestyle regression checker
