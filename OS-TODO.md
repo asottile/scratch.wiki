@@ -5,7 +5,6 @@ Things I want to work on, in a rough prioritization order
 - pyflakes / pycodestyle regression checker
 - requirements-tools rewrite with `--dry-run`
 - make pre-commit.ci ready for pre-commit 2.21
-- modules as protocols!
 - gha cron -> aws
 - manylinux-max
 - contextlib-chdir
