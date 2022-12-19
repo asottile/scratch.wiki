@@ -29,7 +29,6 @@
 - function store_const argparse pattern
 - monkeypatch
 - local offline pypi
-- public / private keys
 - tail recursion
 - booleans are ints
 - subprocess module
