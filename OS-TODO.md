@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- program my desk
 - pre-commit for merge drivers
 - commit via api in pre-commit ci
 - dynamax adventures bot
