@@ -84,3 +84,4 @@
 - short: quit vim on every major OS (kill %1, delete system32, something for macos)
 - xor swap
 - merge driver
+- automatic egg hatching
