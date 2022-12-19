@@ -41,7 +41,6 @@
 - enums
 - filesystem basics
 - super
-- UUOC
 - redo GHA video with set-env changes
 - security headers
 - profile-compatible decorators
