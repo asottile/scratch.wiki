@@ -2,7 +2,6 @@
 
 - intro to yaml
 - asyncio
-- when to pin dependencies
 - why asottile dislikes pathlib
 - bashrc vs bash_profile
 - portable python applications
