@@ -1,8 +1,9 @@
 Things I want to work on, in a rough prioritization order
 
+- new tox (editable by default, deps type / package type)
 - replace streamlabs
 - program my desk
-- pre-commit for merge drivers
+- pre-commit for merge drivers (maybe just in pre-commit?)
 - commit via api in pre-commit ci
 - dynamax adventures bot
 - pyflakes / pycodestyle regression checker
