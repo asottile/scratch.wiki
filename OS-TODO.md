@@ -1,5 +1,7 @@
 Things I want to work on, in a rough prioritization order
 
+- rubies
+- reusable workflows maybe again? (use composite for special features?)
 - new tox (editable by default, deps type / package type)
 - replace streamlabs
 - program my desk
