@@ -84,4 +84,3 @@
 - xor swap
 - merge driver
 - automatic egg hatching
-- debugging video: perl thing
