@@ -84,5 +84,4 @@
 - xor swap
 - merge driver
 - automatic egg hatching
-- zip and unzip
 - debugging video: perl thing
