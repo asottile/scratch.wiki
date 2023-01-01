@@ -9,7 +9,6 @@ Things I want to work on, in a rough prioritization order
 - dynamax adventures bot
 - pyflakes / pycodestyle regression checker
 - requirements-tools rewrite with `--dry-run`
-- make pre-commit.ci ready for pre-commit 2.21
 - gha cron -> aws
 - contextlib-chdir
 - flake8-typing-imports -- figure out how to make not so beeg
