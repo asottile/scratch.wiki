@@ -84,3 +84,4 @@
 - xor swap
 - merge driver
 - automatic egg hatching
+- I ditched azure pipelines
