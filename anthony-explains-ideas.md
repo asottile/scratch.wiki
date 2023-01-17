@@ -83,3 +83,4 @@
 - short: quit vim on every major OS (kill %1, delete system32, something for macos)
 - merge driver
 - casefold
+- `contextlib.suppress`
