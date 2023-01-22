@@ -14,7 +14,6 @@
 - "imports are side-effects" and `from x.y import z; z` vs `from x import y; y.z` and how that affects mocking
 - mocking with pytest
 - tips for live streaming code
-- intro to pytest
 - commandline basics
 - sql basics
 - introduction to flask
