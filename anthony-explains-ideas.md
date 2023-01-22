@@ -63,7 +63,6 @@
 - rollback safe
 - how do cdns work
 - custom exception messages
-- use longopts in scripts
 - what is a terminal emulator vs shell
 - OSS tips: only change one thing
 - no code in `__init__.py`!
