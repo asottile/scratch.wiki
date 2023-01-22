@@ -51,7 +51,6 @@
 - mypy plugin
 - who let you write this? `print(*["=" for _ in range(80)], sep="")` -- maybe call it "all code sucks"?
 - who let you write this? `print(("....{}".format(...)))`
-- who let you write this? `True if foo == 'bar' else False`
 - who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
 - who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - who let you write this? `x: float = False`
