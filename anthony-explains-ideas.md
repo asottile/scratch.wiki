@@ -30,7 +30,6 @@
 - tail recursion
 - booleans are ints
 - subprocess module
-- descriptors
 - all about sets
 - all about lists
 - all about tuples
