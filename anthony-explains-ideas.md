@@ -47,15 +47,17 @@
 - .env
 - crontab
 - mypy plugin
-- who let you write this? `print(*["=" for _ in range(80)], sep="")` -- maybe call it "all code sucks"?
-- who let you write this? `print(("....{}".format(...)))`
-- who let you write this? `subprocess.call((*('foo',), *('bar',)))` (black)
-- who let you write this? `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
-- who let you write this? `x: float = False`
-- who let you write this? `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
-- who let you write this? `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
-- who let you write this? `f'<img {src=} {alt=}>'`
-- who: `command-that-can-fail | true`
+- acs: `print(*["=" for _ in range(80)], sep="")` -- maybe call it "all code sucks"?
+- acs: `print(("....{}".format(...)))`
+- acs: `subprocess.call((*('foo',), *('bar',)))` (black)
+- acs: `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
+- acs: `x: float = False`
+- acs: `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
+- acs: `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
+- acs: `f'<img {src=} {alt=}>'`
+- acs: `command-that-can-fail | true`
+- acs: raises(Exception)
+- acs: raises, but with extra code that doesn't run indented
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
