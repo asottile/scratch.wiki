@@ -47,7 +47,6 @@
 - .env
 - crontab
 - mypy plugin
-- acs: `print(*["=" for _ in range(80)], sep="")` -- maybe call it "all code sucks"?
 - acs: `print(("....{}".format(...)))`
 - acs: `subprocess.call((*('foo',), *('bar',)))` (black)
 - acs: `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
