@@ -79,4 +79,3 @@
 - short: `git add .` => `git add -u`
 - short: quit vim on every major OS (kill %1, delete system32, macos: plug in external monitor)
 - merge driver
-- pytest raises match
