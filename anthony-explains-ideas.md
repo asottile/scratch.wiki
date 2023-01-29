@@ -33,7 +33,7 @@
 - all about sets
 - all about lists
 - all about tuples
-- all about strings
+- string operators and methods
 - generic vs concrete parameters for apis
 - enums
 - filesystem basics
