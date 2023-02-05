@@ -81,4 +81,3 @@
 - merge driver
 - how to rerun tests on github
 - how do virtualenvs actually work?
-- python's optimize mode isn't worth it
