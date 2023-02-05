@@ -80,3 +80,4 @@
 - short: quit vim on every major OS (kill %1, delete system32, macos: plug in external monitor)
 - merge driver
 - how to rerun tests on github
+- how do virtualenvs actually work?
