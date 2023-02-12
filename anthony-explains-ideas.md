@@ -48,7 +48,6 @@
 - crontab
 - mypy plugin
 - acs: `print(("....{}".format(...)))`
-- acs: `subprocess.call((*('foo',), *('bar',)))` (black)
 - acs: `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - acs: `x: float = False`
 - acs: `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
