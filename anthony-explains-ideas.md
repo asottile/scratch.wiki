@@ -49,7 +49,6 @@
 - mypy plugin
 - acs: `print(("....{}".format(...)))`
 - acs: `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
-- acs: `x: float = False`
 - acs: `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
 - acs: `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
 - acs: `f'<img {src=} {alt=}>'`
