@@ -77,3 +77,5 @@
 - short: `git add .` => `git add -u`
 - short: quit vim on every major OS (kill %1, delete system32, macos: plug in external monitor)
 - merge driver
+- rollforward / rollback
+- how I made pre-commit's github actions faster
