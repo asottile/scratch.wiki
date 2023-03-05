@@ -52,7 +52,6 @@
 - acs: `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
 - acs: `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
 - acs: `f'<img {src=} {alt=}>'`
-- acs: `command-that-can-fail | true`
 - acs: raises(Exception)
 - acs: raises, but with extra code that doesn't run indented
 - interview tips: "find the bug" type problem
