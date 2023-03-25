@@ -77,3 +77,4 @@
 - merge driver
 - rollforward / rollback
 - `git add .` from subdir, `git add :/`
+- `'s' * 2` vs. `'s' * i`
