@@ -77,3 +77,4 @@
 - merge driver
 - rollforward / rollback
 - I made sentry faster wow
+- docker mounts file vs directory
