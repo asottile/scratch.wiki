@@ -76,4 +76,3 @@
 - short: quit vim on every major OS (kill %1, delete system32, macos: plug in external monitor)
 - merge driver
 - rollforward / rollback
-- I made sentry faster wow
