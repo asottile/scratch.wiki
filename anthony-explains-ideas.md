@@ -77,3 +77,4 @@
 - merge driver
 - rollforward / rollback
 - vendoring
+- oidc
