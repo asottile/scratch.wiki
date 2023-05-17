@@ -78,3 +78,4 @@
 - rollforward / rollback
 - vendoring
 - oidc
+- secrets in docker
