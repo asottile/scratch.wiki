@@ -79,3 +79,4 @@
 - vendoring
 - oidc
 - secrets in docker
+- what's new in 3.12
