@@ -51,8 +51,8 @@
 - acs: `x = {}; x['a'] = 'f'; x['b'] = 1; # ...`
 - acs: `cd $SCRIPT_DIR && cd .. && cd .. && cd ..`
 - acs: `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
-- acs: raises(Exception)
 - acs: raises, but with extra code that doesn't run indented
+- acs: `with open(file) if file is not None else sys.stdin as stream:`
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
