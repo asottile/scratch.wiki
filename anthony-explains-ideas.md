@@ -81,3 +81,4 @@
 - what's new in 3.12
 - trampoline
 - soft keyword
+- ENV LANG=C.UTF-8
