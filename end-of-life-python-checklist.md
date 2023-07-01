@@ -1,0 +1,1 @@
+## update setup-cfg-fmt for the new minimum version
