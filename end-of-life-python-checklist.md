@@ -6,3 +6,4 @@
 - update `--py3x-plus` in `.pre-commit-config.yaml`
 - remove any version-specific code
 - update github actions
+- update python_requires
