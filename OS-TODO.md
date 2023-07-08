@@ -6,7 +6,6 @@ Things I want to work on, in a rough prioritization order
 - program my desk
 - pre-commit for merge drivers (maybe just in pre-commit?)
 - commit via api in pre-commit ci
-- dynamax adventures bot
 - pyflakes / pycodestyle regression checker
 - requirements-tools rewrite with `--dry-run`
 - gha cron -> aws
