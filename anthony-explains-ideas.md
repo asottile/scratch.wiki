@@ -80,3 +80,4 @@
 - oidc
 - what's new in 3.12
 - trampoline
+- environment variables for a single command + env
