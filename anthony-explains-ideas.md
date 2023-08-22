@@ -78,6 +78,5 @@
 - vendoring
 - oidc
 - trampoline
-- js Symbol
 - --first-parent
 - new job expectations
