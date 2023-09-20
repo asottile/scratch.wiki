@@ -84,3 +84,4 @@
 - --word-diff
 - docker security scanners are all garbage
 - docker run --add-host ...:host-gateway
+- constants find bad
