@@ -84,3 +84,4 @@
 - --word-diff
 - docker security scanners are all garbage
 - constants find bad
+- git filterbranch
