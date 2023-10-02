@@ -85,3 +85,4 @@
 - docker security scanners are all garbage
 - constants find bad
 - git filterbranch
+- PEP 669
