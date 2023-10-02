@@ -18,9 +18,9 @@ for example [this PR](https://github.com/asottile/pyupgrade/pull/741)
 
 for example, importlib-metadata in python3.8
 
-### update azure pipeline templates
+### update github actions workflows
 
-for example [this PR](https://github.com/asottile/azure-pipeline-templates/pull/35)
+for example [this PR](https://github.com/asottile/workflows/pull/35)
 
 ### update pre-commit.ci pythons
 
