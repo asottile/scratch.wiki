@@ -86,3 +86,4 @@
 - constants find bad
 - git filterbranch
 - PEP 669
+- pypi yanking
