@@ -1,5 +1,6 @@
 Things I want to work on, in a rough prioritization order
 
+- fix !followage
 - rubies -- maybe just use https://github.com/ruby/setup-ruby
 - new tox (editable by default, deps type / package type)
 - replace streamlabs
