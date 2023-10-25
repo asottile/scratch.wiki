@@ -84,6 +84,5 @@
 - --word-diff
 - docker security scanners are all garbage
 - constants find bad
-- git filterbranch
+- git filter-branch
 - PEP 669
-- the only place I use backslahses in python
