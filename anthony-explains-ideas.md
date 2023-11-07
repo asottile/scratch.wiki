@@ -88,3 +88,4 @@
 - PEP 669
 - 3.12 new fstrings rehash
 - 3.12 new type aliases / generics rehash
+- 3.11 atomic groups
