@@ -87,5 +87,5 @@
 - git filter-branch
 - PEP 669
 - 3.12 new fstrings rehash
-- 3.12 new type aliases / generics rehash
 - 3.11 atomic groups
+- `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
