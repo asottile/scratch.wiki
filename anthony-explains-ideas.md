@@ -19,7 +19,6 @@
 - introduction to flask
 - lambda flask app in aws
 - typing a custom mutable sequence
-- prefer tuples to lists
 - logging
 - dataclasses vs attrs
 - read only properties with data hiding
