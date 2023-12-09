@@ -87,3 +87,4 @@
 - PEP 669
 - 3.11 atomic groups
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
+- junction
