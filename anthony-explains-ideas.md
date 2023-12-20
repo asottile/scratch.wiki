@@ -82,9 +82,8 @@
 - docker buildx: `--cache-to type=inline` + `--cache-from type=registry,ref=img`
 - --word-diff
 - docker security scanners are all garbage
-- constants find bad
+- constants file bad
 - git filter-branch
 - PEP 669
-- 3.11 atomic groups
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
