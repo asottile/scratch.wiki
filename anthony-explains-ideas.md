@@ -86,3 +86,4 @@
 - PEP 669
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
+- https://github.com/psf/black/issues/4275
