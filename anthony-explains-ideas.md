@@ -88,3 +88,4 @@
 - junction
 - LazyObject
 - --fixup / --autosquash
+- different ways to make an empty generator and why it is needed
