@@ -89,3 +89,4 @@
 - --fixup / --autosquash
 - different ways to make an empty generator and why it is needed
 - --dissociate
+- uh oh I'm maintaining pyuwsgi
