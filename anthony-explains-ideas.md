@@ -86,7 +86,6 @@
 - PEP 669
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
-- LazyObject
 - --fixup / --autosquash
 - different ways to make an empty generator and why it is needed
 - --dissociate
