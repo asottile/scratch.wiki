@@ -87,5 +87,4 @@
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
 - --fixup / --autosquash
-- --dissociate
 - uh oh I'm maintaining pyuwsgi
