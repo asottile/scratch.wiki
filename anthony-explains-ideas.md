@@ -87,3 +87,4 @@
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
 - --fixup / --autosquash
+- skip_file_prefixes warnings
