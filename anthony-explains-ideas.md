@@ -88,3 +88,4 @@
 - junction
 - --fixup / --autosquash
 - skip_file_prefixes warnings
+- new computer faq video update thingy
