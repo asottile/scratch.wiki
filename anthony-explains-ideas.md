@@ -76,7 +76,6 @@
 - merge driver
 - rollforward / rollback
 - vendoring
-- oidc
 - trampoline
 - new job expectations
 - docker buildx: `--cache-to type=inline` + `--cache-from type=registry,ref=img`
