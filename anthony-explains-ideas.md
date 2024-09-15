@@ -51,7 +51,6 @@
 - acs: `def run_command(cmd: str): return subprocess.Popen(f'bash -c "{cmd}"', shell=True)`
 - acs: raises, but with extra code that doesn't run indented
 - acs: `with open(file) if file is not None else sys.stdin as stream:`
-- acs: `lst = list(sorted(list(dct.keys()))); last.reverse()`
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
 - interview tips: "system design" type problem
