@@ -1,6 +1,6 @@
 ### update the max version supported in setup-cfg-fmt
 
-for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/22)
+for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/247)
 
 ### regenerate symbols in flake8-typing-imports
 
