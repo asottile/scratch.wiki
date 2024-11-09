@@ -85,3 +85,4 @@
 - junction
 - --fixup / --autosquash
 - new computer faq video update thingy
+- `NoReturn` / `Never` is sorta dangerous when used wrong (mypy doesn't check unreachable code!)
