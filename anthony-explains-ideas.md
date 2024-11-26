@@ -80,9 +80,7 @@
 - docker security scanners are all garbage
 - constants file bad
 - git filter-branch
-- PEP 669
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
 - --fixup / --autosquash
 - new computer faq video update thingy
-- `NoReturn` / `Never` is sorta dangerous when used wrong (mypy doesn't check unreachable code!)
