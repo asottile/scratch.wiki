@@ -87,5 +87,4 @@
 - pgo
 - sticky sessions?
 - tp: abstract class card
-- tp: narrow to Literal
 - tp: index of object (list of heterogenous dicts)
