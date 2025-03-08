@@ -88,3 +88,4 @@
 - sticky sessions?
 - tp: abstract class card
 - tp: index of object (list of heterogenous dicts)
+- tp: _Missing as enum
