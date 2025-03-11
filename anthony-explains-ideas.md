@@ -86,6 +86,6 @@
 - new computer faq video update thingy
 - pgo
 - sticky sessions?
-- tp: abstract class card
 - tp: index of object (list of heterogenous dicts)
 - tp: _Missing as enum
+- tp: properly typing a generic `flatten`
