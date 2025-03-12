@@ -88,4 +88,3 @@
 - sticky sessions?
 - tp: index of object (list of heterogenous dicts)
 - tp: _Missing as enum
-- tp: properly typing a generic `flatten`
