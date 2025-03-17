@@ -52,7 +52,6 @@
 - acs: raises, but with extra code that doesn't run indented
 - interview tips: "find the bug" type problem
 - interview tips: "behavioural" type problem
-- interview tips: "system design" type problem
 - rollback safe
 - how do cdns work
 - custom exception messages
