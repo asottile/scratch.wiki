@@ -87,4 +87,3 @@
 - sticky sessions?
 - tp: index of object (list of heterogenous dicts)
 - tp: _Missing as enum
-- acs: https://github.com/getsentry/sentry/blob/f8160bc14a0e74f1c0d2cf074d0a14b7b8cfb41c/src/sentry/models/files/abstractfileblob.py#L170
