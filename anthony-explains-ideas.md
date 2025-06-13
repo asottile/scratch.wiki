@@ -86,3 +86,4 @@
 - pgo
 - sticky sessions?
 - tp: index of object (list of heterogenous dicts)
+- when `type` gets shadowed in annotations 
