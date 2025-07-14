@@ -86,4 +86,3 @@
 - pgo
 - sticky sessions?
 - tp: index of object (list of heterogenous dicts)
-- what is shift left
