@@ -89,3 +89,4 @@
 - I don't use the python docs all that much any more -- mostly just look at typeshed now (need to find an example!)
 - slots again
 - assret
+- assert_called_with with hard to `__eq__` objects
