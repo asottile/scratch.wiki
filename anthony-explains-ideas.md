@@ -88,3 +88,4 @@
 - tp: index of object (list of heterogenous dicts)
 - I don't use the python docs all that much any more -- mostly just look at typeshed now (need to find an example!)
 - slots again
+- assret
