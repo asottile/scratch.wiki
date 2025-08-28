@@ -90,3 +90,4 @@
 - slots again
 - assert_called_with with hard to `__eq__` objects
 - string.letters python 2 shenanigans
+- github wikis are just git repos!
