@@ -88,3 +88,4 @@
 - tp: index of object (list of heterogenous dicts)
 - slots again
 - assert_called_with with hard to `__eq__` objects
+- tp: `def dumps(o, **kwargs: Never)`
