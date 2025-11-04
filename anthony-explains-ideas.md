@@ -91,3 +91,5 @@
 - sentry mypy data and user graphs :)
 - black performance improvement?
 - sudo --validate
+- git is forever
+- mypy at scale
