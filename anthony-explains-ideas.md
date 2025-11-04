@@ -89,7 +89,7 @@
 - slots again
 - assert_called_with with hard to `__eq__` objects
 - sentry mypy data and user graphs :)
-- black performance improvement?
+- splitting a repo out of a monorepo w/ filter-branch
 - sudo --validate
 - git is forever
 - mypy at scale
