@@ -93,3 +93,4 @@
 - sudo --validate
 - git is forever
 - mypy at scale
+- repo rename trick
