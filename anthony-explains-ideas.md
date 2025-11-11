@@ -89,7 +89,6 @@
 - slots again
 - assert_called_with with hard to `__eq__` objects
 - splitting a repo out of a monorepo w/ filter-branch
-- sudo --validate
 - git is forever (both: don't keep around dead things, and don't check in giant things)
 - mypy at scale
 - repo rename trick
