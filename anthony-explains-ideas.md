@@ -91,4 +91,3 @@
 - splitting a repo out of a monorepo w/ filter-branch
 - git is forever (both: don't keep around dead things, and don't check in giant things)
 - mypy at scale
-- repo rename trick
