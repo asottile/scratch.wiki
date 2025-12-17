@@ -88,6 +88,5 @@
 - tp: index of object (list of heterogenous dicts)
 - slots again
 - assert_called_with with hard to `__eq__` objects
-- splitting a repo out of a monorepo w/ filter-branch
 - mypy at scale
 - jaseci rewrite
