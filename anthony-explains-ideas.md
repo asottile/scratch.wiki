@@ -78,7 +78,6 @@
 - docker buildx: `--cache-to type=inline` + `--cache-from type=registry,ref=img`
 - docker security scanners are all garbage
 - constants file bad
-- git filter-branch
 - `TypeVar("T", bound=int | str)` vs `TypeVar("T", int, str)`
 - junction
 - --fixup / --autosquash
