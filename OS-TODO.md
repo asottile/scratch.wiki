@@ -10,7 +10,6 @@ Things I want to work on, in a rough prioritization order
 - pyflakes / pycodestyle regression checker
 - requirements-tools rewrite with `--dry-run`
 - gha cron -> aws
-- contextlib-chdir
 - super chats twitch bot integration
 - python profile but separate imports
 - rebase squash github app?
