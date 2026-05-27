@@ -88,4 +88,3 @@
 - slots again
 - assert_called_with with hard to `__eq__` objects
 - mypy at scale
-- markdown lists should always be 1.
