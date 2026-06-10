@@ -59,7 +59,6 @@
 - OSS tips: only change one thing
 - no code in `__init__.py`!
 - weighted choice random thing
-- how to mock open
 - small integers cache
 - string interning
 - type variance (c# in/out + generics)
