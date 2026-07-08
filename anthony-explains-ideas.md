@@ -85,5 +85,4 @@
 - sticky sessions?
 - tp: index of object (list of heterogenous dicts)
 - slots again
-- assert_called_with with hard to `__eq__` objects
 - mypy at scale
