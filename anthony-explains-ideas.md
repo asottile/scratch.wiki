@@ -87,3 +87,4 @@
 - slots again
 - mypy at scale
 - true private in python (not)
+- git checkout -m
