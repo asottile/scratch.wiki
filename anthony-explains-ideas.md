@@ -86,3 +86,4 @@
 - tp: index of object (list of heterogenous dicts)
 - slots again
 - mypy at scale
+- case minimizer thing (maybe with coverage?)
