@@ -1,10 +1,7 @@
-### regenerate symbols in flake8-typing-imports
-
-for example [this PR](https://github.com/asottile/flake8-typing-imports/pull/22)
-
 ### update the max version supported in setup-cfg-fmt
 
 for example [this PR](https://github.com/asottile/setup-cfg-fmt/pull/247)
+
 ### regenerate reorder-python-imports symbols
 
 for example [this PR](https://github.com/asottile/reorder_python_imports/pull/309)
