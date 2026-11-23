@@ -86,3 +86,4 @@
 - tp: index of object (list of heterogenous dicts)
 - slots again
 - mypy at scale
+- `.pth` files in import profiling
